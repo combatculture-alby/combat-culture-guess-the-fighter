@@ -457,5 +457,22 @@
     "Expert (All Sports)::Easy": "Muay Thai::Stamp Fairtex",
     "Expert (All Sports)::Medium": "Muay Thai::Yothin FA Group",
     "Expert (All Sports)::Hard": "MMA::Mark Coleman"
+  },
+  "2026-12-01": {
+    "Muay Thai::Easy": "Muay Thai::Ramon Dekkers",
+    "Muay Thai::Medium": "Muay Thai::Sagetdao Petpayathai",
+    "Muay Thai::Hard": "Muay Thai::Genji Umeno",
+    "Boxing::Easy": "Boxing::Muhammad Ali",
+    "Boxing::Medium": "Boxing::Gervonta Davis",
+    "Boxing::Hard": "Boxing::David Tua",
+    "Kickboxing::Easy": "Kickboxing::Badr Hari",
+    "Kickboxing::Medium": "Kickboxing::Rob Kaman",
+    "Kickboxing::Hard": "Kickboxing::Branko Cikatic",
+    "MMA::Easy": "MMA::Jose Aldo",
+    "MMA::Medium": "MMA::Rafael dos Anjos",
+    "MMA::Hard": "MMA::Mark Kerr",
+    "Expert (All Sports)::Easy": "MMA::Alexander Volkanovski",
+    "Expert (All Sports)::Medium": "Boxing::Juan Manuel Marquez",
+    "Expert (All Sports)::Hard": "Muay Thai::Veeraphol Sahaprom"
   }
 }
