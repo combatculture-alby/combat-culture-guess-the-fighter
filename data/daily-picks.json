@@ -474,5 +474,22 @@
     "Expert (All Sports)::Easy": "MMA::Alexander Volkanovski",
     "Expert (All Sports)::Medium": "Boxing::Juan Manuel Marquez",
     "Expert (All Sports)::Hard": "Muay Thai::Veeraphol Sahaprom"
+  },
+  "2026-12-02": {
+    "Muay Thai::Easy": "Muay Thai::Superlek Kiatmuu9",
+    "Muay Thai::Medium": "Muay Thai::Ferrari Fairtex",
+    "Muay Thai::Hard": "Muay Thai::Ognjen Topic",
+    "Boxing::Easy": "Boxing::Sugar Ray Leonard",
+    "Boxing::Medium": "Boxing::Erik Morales",
+    "Boxing::Hard": "Boxing::Salvador Sanchez",
+    "Kickboxing::Easy": "Kickboxing::Rico Verhoeven",
+    "Kickboxing::Medium": "Kickboxing::Andy Souwer",
+    "Kickboxing::Hard": "Kickboxing::Kaew Fairtex",
+    "MMA::Easy": "MMA::Islam Makhachev",
+    "MMA::Medium": "MMA::Junior dos Santos",
+    "MMA::Hard": "MMA::Renzo Gracie",
+    "Expert (All Sports)::Easy": "Muay Thai::Dieselnoi Chor Thanasukarn",
+    "Expert (All Sports)::Medium": "Muay Thai::Sagetdao Petpayathai",
+    "Expert (All Sports)::Hard": "Kickboxing::Rick Roufus"
   }
 }
