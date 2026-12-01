@@ -491,5 +491,22 @@
     "Expert (All Sports)::Easy": "Muay Thai::Dieselnoi Chor Thanasukarn",
     "Expert (All Sports)::Medium": "Muay Thai::Sagetdao Petpayathai",
     "Expert (All Sports)::Hard": "Kickboxing::Rick Roufus"
+  },
+  "2026-12-03": {
+    "Muay Thai::Easy": "Muay Thai::Rodtang Jitmuangnon",
+    "Muay Thai::Medium": "Muay Thai::Allycia Hellen Rodrigues",
+    "Muay Thai::Hard": "Muay Thai::Rodlek P.K. Saenchaimuaythaigym",
+    "Boxing::Easy": "Boxing::Joe Frazier",
+    "Boxing::Medium": "Boxing::Sonny Liston",
+    "Boxing::Hard": "Boxing::Nigel Benn",
+    "Kickboxing::Easy": "Kickboxing::Ernesto Hoost",
+    "Kickboxing::Medium": "Kickboxing::Nieky Holzken",
+    "Kickboxing::Hard": "Kickboxing::Tiffany van Soest",
+    "MMA::Easy": "MMA::Chuck Liddell",
+    "MMA::Medium": "MMA::Ken Shamrock",
+    "MMA::Hard": "MMA::Josh Barnett",
+    "Expert (All Sports)::Easy": "Boxing::George Foreman",
+    "Expert (All Sports)::Medium": "Muay Thai::Phetjeeja Lukjaoporongtom",
+    "Expert (All Sports)::Hard": "Kickboxing::Sam Greco"
   }
 }
