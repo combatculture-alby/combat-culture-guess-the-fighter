@@ -508,5 +508,22 @@
     "Expert (All Sports)::Easy": "Boxing::George Foreman",
     "Expert (All Sports)::Medium": "Muay Thai::Phetjeeja Lukjaoporongtom",
     "Expert (All Sports)::Hard": "Kickboxing::Sam Greco"
+  },
+  "2026-12-04": {
+    "Muay Thai::Easy": "Muay Thai::Yodsanklai Fairtex",
+    "Muay Thai::Medium": "Muay Thai::Nadaka Yoshinari",
+    "Muay Thai::Hard": "Muay Thai::Kongtoranee Payakaroon",
+    "Boxing::Easy": "Boxing::Canelo Alvarez",
+    "Boxing::Medium": "Boxing::Deontay Wilder",
+    "Boxing::Hard": "Boxing::David Tua",
+    "Kickboxing::Easy": "Kickboxing::Superbon Singha Mawynn",
+    "Kickboxing::Medium": "Kickboxing::Mike Bernardo",
+    "Kickboxing::Hard": "Kickboxing::Bill Wallace",
+    "MMA::Easy": "MMA::Khabib Nurmagomedov",
+    "MMA::Medium": "MMA::Vitor Belfort",
+    "MMA::Hard": "MMA::Gilbert Melendez",
+    "Expert (All Sports)::Easy": "Muay Thai::Samart Payakaroon",
+    "Expert (All Sports)::Medium": "Muay Thai::Nabil Anane",
+    "Expert (All Sports)::Hard": "Muay Thai::Sangtiennoi Sor Rungroj"
   }
 }
