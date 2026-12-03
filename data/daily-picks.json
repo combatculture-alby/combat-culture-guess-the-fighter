@@ -525,5 +525,22 @@
     "Expert (All Sports)::Easy": "Muay Thai::Samart Payakaroon",
     "Expert (All Sports)::Medium": "Muay Thai::Nabil Anane",
     "Expert (All Sports)::Hard": "Muay Thai::Sangtiennoi Sor Rungroj"
+  },
+  "2026-12-05": {
+    "Muay Thai::Easy": "Muay Thai::Sagat Petchyindee",
+    "Muay Thai::Medium": "Muay Thai::Oley Kiatoneway",
+    "Muay Thai::Hard": "Muay Thai::Thepnimit Sitmonchai",
+    "Boxing::Easy": "Boxing::Julio Cesar Chavez",
+    "Boxing::Medium": "Boxing::Marvin Hagler",
+    "Boxing::Hard": "Boxing::Chris Eubank Sr.",
+    "Kickboxing::Easy": "Kickboxing::Andy Hug",
+    "Kickboxing::Medium": "Kickboxing::Sitthichai Sitsongpeenong",
+    "Kickboxing::Hard": "Kickboxing::Joe Lewis",
+    "MMA::Easy": "MMA::Demetrious Johnson",
+    "MMA::Medium": "MMA::Tony Ferguson",
+    "MMA::Hard": "MMA::Mark Coleman",
+    "Expert (All Sports)::Easy": "Muay Thai::Ramon Dekkers",
+    "Expert (All Sports)::Medium": "Kickboxing::Petchpanomrung Kiatmuu9",
+    "Expert (All Sports)::Hard": "Muay Thai::Genji Umeno"
   }
 }
