@@ -542,5 +542,22 @@
     "Expert (All Sports)::Easy": "Muay Thai::Ramon Dekkers",
     "Expert (All Sports)::Medium": "Kickboxing::Petchpanomrung Kiatmuu9",
     "Expert (All Sports)::Hard": "Muay Thai::Genji Umeno"
+  },
+  "2026-12-06": {
+    "Muay Thai::Easy": "Muay Thai::Stamp Fairtex",
+    "Muay Thai::Medium": "Muay Thai::Nathan Corbett",
+    "Muay Thai::Hard": "Muay Thai::Boonlai Sor.Thanikul",
+    "Boxing::Easy": "Boxing::Rocky Marciano",
+    "Boxing::Medium": "Boxing::Marcos Maidana",
+    "Boxing::Hard": "Boxing::David Tua",
+    "Kickboxing::Easy": "Kickboxing::Alistair Overeem",
+    "Kickboxing::Medium": "Kickboxing::Masato",
+    "Kickboxing::Hard": "Kickboxing::Rick Roufus",
+    "MMA::Easy": "MMA::Israel Adesanya",
+    "MMA::Medium": "MMA::Frank Shamrock",
+    "MMA::Hard": "MMA::Stephan Bonnar",
+    "Expert (All Sports)::Easy": "MMA::BJ Penn",
+    "Expert (All Sports)::Medium": "Muay Thai::Oley Kiatoneway",
+    "Expert (All Sports)::Hard": "Muay Thai::Toshio Fujiwara"
   }
 }
