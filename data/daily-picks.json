@@ -559,5 +559,22 @@
     "Expert (All Sports)::Easy": "MMA::BJ Penn",
     "Expert (All Sports)::Medium": "Muay Thai::Oley Kiatoneway",
     "Expert (All Sports)::Hard": "Muay Thai::Toshio Fujiwara"
+  },
+  "2026-12-07": {
+    "Muay Thai::Easy": "Muay Thai::Nong-O Hama",
+    "Muay Thai::Medium": "Muay Thai::Sylvie von Duuglas-Ittu",
+    "Muay Thai::Hard": "Muay Thai::Sangtiennoi Sor Rungroj",
+    "Boxing::Easy": "Boxing::Naoya Inoue",
+    "Boxing::Medium": "Boxing::Shane Mosley",
+    "Boxing::Hard": "Boxing::Chris Eubank Sr.",
+    "Kickboxing::Easy": "Kickboxing::Buakaw Banchamek",
+    "Kickboxing::Medium": "Kickboxing::Petchpanomrung Kiatmuu9",
+    "Kickboxing::Hard": "Kickboxing::Petchtanong Petchfergus",
+    "MMA::Easy": "MMA::Sean O'Malley",
+    "MMA::Medium": "MMA::Lyoto Machida",
+    "MMA::Hard": "MMA::Antonio Rogerio Nogueira",
+    "Expert (All Sports)::Easy": "Kickboxing::Alistair Overeem",
+    "Expert (All Sports)::Medium": "MMA::Mark Hunt",
+    "Expert (All Sports)::Hard": "Kickboxing::Branko Cikatic"
   }
 }
