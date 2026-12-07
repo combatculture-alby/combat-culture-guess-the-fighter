@@ -593,5 +593,22 @@
     "Expert (All Sports)::Easy": "MMA::Alex Pereira",
     "Expert (All Sports)::Medium": "Kickboxing::Anissa Meksen",
     "Expert (All Sports)::Hard": "Kickboxing::Bill Wallace"
+  },
+  "2026-12-09": {
+    "Muay Thai::Easy": "Muay Thai::Samart Payakaroon",
+    "Muay Thai::Medium": "Muay Thai::Samson Dutch Boy Gym",
+    "Muay Thai::Hard": "Muay Thai::Neungsiam Fairtex",
+    "Boxing::Easy": "Boxing::Oleksandr Usyk",
+    "Boxing::Medium": "Boxing::Vasiliy Lomachenko",
+    "Boxing::Hard": "Boxing::Andy Ruiz",
+    "Kickboxing::Easy": "Kickboxing::Peter Aerts",
+    "Kickboxing::Medium": "Kickboxing::Mark Hunt",
+    "Kickboxing::Hard": "Kickboxing::Yoshihiro Sato",
+    "MMA::Easy": "MMA::Royce Gracie",
+    "MMA::Medium": "MMA::Rich Franklin",
+    "MMA::Hard": "MMA::Mark Coleman",
+    "Expert (All Sports)::Easy": "MMA::Charles Oliveira",
+    "Expert (All Sports)::Medium": "Muay Thai::Petchboonchu FA Group",
+    "Expert (All Sports)::Hard": "Kickboxing::Joe Lewis"
   }
 }
