@@ -610,5 +610,22 @@
     "Expert (All Sports)::Easy": "MMA::Charles Oliveira",
     "Expert (All Sports)::Medium": "Muay Thai::Petchboonchu FA Group",
     "Expert (All Sports)::Hard": "Kickboxing::Joe Lewis"
+  },
+  "2026-12-10": {
+    "Muay Thai::Easy": "Muay Thai::Tawanchai P.K. Saenchaimuaythaigym",
+    "Muay Thai::Medium": "Muay Thai::Petchmorakot Petchyindee Academy",
+    "Muay Thai::Hard": "Muay Thai::Jean-Charles Skarbowsky",
+    "Boxing::Easy": "Boxing::Lennox Lewis",
+    "Boxing::Medium": "Boxing::Adrien Broner",
+    "Boxing::Hard": "Boxing::Jaron Ennis",
+    "Kickboxing::Easy": "Kickboxing::Giorgio Petrosyan",
+    "Kickboxing::Medium": "Kickboxing::Masaaki Noiri",
+    "Kickboxing::Hard": "Kickboxing::Albert Kraus",
+    "MMA::Easy": "MMA::Amanda Nunes",
+    "MMA::Medium": "MMA::Mark Hunt",
+    "MMA::Hard": "MMA::Kimo Leopoldo",
+    "Expert (All Sports)::Easy": "Muay Thai::John Wayne Parr",
+    "Expert (All Sports)::Medium": "MMA::Khamzat Chimaev",
+    "Expert (All Sports)::Hard": "Kickboxing::Kaew Fairtex"
   }
 }
