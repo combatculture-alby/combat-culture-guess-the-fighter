@@ -627,5 +627,22 @@
     "Expert (All Sports)::Easy": "Muay Thai::John Wayne Parr",
     "Expert (All Sports)::Medium": "MMA::Khamzat Chimaev",
     "Expert (All Sports)::Hard": "Kickboxing::Kaew Fairtex"
+  },
+  "2026-12-11": {
+    "Muay Thai::Easy": "Muay Thai::Jonathan Haggerty",
+    "Muay Thai::Medium": "Muay Thai::Saeksan Or. Kwanmuang",
+    "Muay Thai::Hard": "Muay Thai::Bunkerd Fairtex",
+    "Boxing::Easy": "Boxing::Oscar De La Hoya",
+    "Boxing::Medium": "Boxing::Larry Holmes",
+    "Boxing::Hard": "Boxing::Salvador Sanchez",
+    "Kickboxing::Easy": "Kickboxing::Mirko Cro Cop",
+    "Kickboxing::Medium": "Kickboxing::Anissa Meksen",
+    "Kickboxing::Hard": "Kickboxing::Maurice Smith",
+    "MMA::Easy": "MMA::Ronda Rousey",
+    "MMA::Medium": "MMA::Wanderlei Silva",
+    "MMA::Hard": "MMA::Josh Barnett",
+    "Expert (All Sports)::Easy": "MMA::Mirko Cro Cop",
+    "Expert (All Sports)::Medium": "Muay Thai::Dany Bill",
+    "Expert (All Sports)::Hard": "Muay Thai::Chamuekpet Hapalang"
   }
 }
