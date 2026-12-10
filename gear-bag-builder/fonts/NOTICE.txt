@@ -1,0 +1,7 @@
+IBM Plex Sans
+Copyright © 2017 IBM Corp. with Reserved Font Name "Plex"
+Licensed under the SIL Open Font License, Version 1.1. See OFL.txt.
+
+Krona One
+Copyright © 2011 The Krona One Project Authors
+Licensed under the SIL Open Font License, Version 1.1. See OFL.txt.

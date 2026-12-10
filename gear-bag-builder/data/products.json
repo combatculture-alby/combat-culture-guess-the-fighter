@@ -1,0 +1,3207 @@
+{
+  "disclosure": "Disclosure: As an Amazon Associate, Combat Culture earns from qualifying purchases. Some links on this page are affiliate or partner links, at no extra cost to you.",
+  "stretchNote": "This is the most affordable match in the guides for how you train.",
+  "tierPriceBands": {
+    "budget": [
+      10,
+      40
+    ],
+    "mid": [
+      60,
+      130
+    ],
+    "premium": [
+      150,
+      250
+    ]
+  },
+  "links": {
+    "youtube": "https://www.youtube.com/@CombatCultureUSA?sub_confirmation=1",
+    "youtubeLabel": "Watch Combat Culture on YouTube",
+    "instagram": "https://www.instagram.com/combatcultureusa/",
+    "instagramLabel": "Follow @combatcultureusa",
+    "site": "https://combatcultureusa.com/"
+  },
+  "ownedLabels": {
+    "gloves": "Gloves",
+    "wraps": "Hand wraps",
+    "shins": "Shin guards",
+    "mouthguard": "Mouthguard",
+    "headgear": "Headgear",
+    "bag": "Gym bag",
+    "mma-gloves": "MMA gloves",
+    "gi": "Gi",
+    "rashguard": "Rash guard",
+    "belt": "BJJ belt",
+    "shorts": "Shorts",
+    "towel": "Gym towel"
+  },
+  "slotLabels": {
+    "gloves": "Gloves",
+    "hand-wraps": "Hand wraps",
+    "mouthguard": "Mouthguard",
+    "gym-bag": "Gym bag",
+    "care": "Glove deodorizer",
+    "recovery": "Recovery tool",
+    "shin-guards": "Shin guards",
+    "headgear": "Headgear",
+    "mma-gloves": "MMA gloves",
+    "gi": "Gi",
+    "rashguard": "Rash guard",
+    "belt": "BJJ belt",
+    "shorts": "Shorts",
+    "knee-pads": "Knee pads",
+    "elbow-pads": "Elbow pads",
+    "groin": "Groin protector",
+    "thai-pads": "Thai pads",
+    "towel": "Gym towel"
+  },
+  "slotSections": {
+    "gloves": "train",
+    "hand-wraps": "train",
+    "mma-gloves": "train",
+    "gi": "train",
+    "rashguard": "train",
+    "belt": "train",
+    "shorts": "train",
+    "shin-guards": "train",
+    "knee-pads": "train",
+    "elbow-pads": "train",
+    "groin": "train",
+    "mouthguard": "train",
+    "headgear": "train",
+    "gym-bag": "train",
+    "towel": "train",
+    "thai-pads": "train",
+    "care": "care",
+    "recovery": "recover"
+  },
+  "sections": [
+    {
+      "id": "train",
+      "title": "In the bag",
+      "lede": "One pick for each slot. A couple of other ways to buy it sit on the card."
+    },
+    {
+      "id": "care",
+      "title": "Keep it fresh",
+      "lede": "From the gear-care guide. Sweat is what ruins equipment."
+    },
+    {
+      "id": "recover",
+      "title": "After class",
+      "lede": "One recovery pick. The guide's point is that most of this is optional."
+    }
+  ],
+  "rules": {
+    "slots": [
+      "gloves",
+      "hand-wraps",
+      "mouthguard",
+      "gym-bag",
+      "care",
+      "recovery"
+    ],
+    "sportSlots": {
+      "muay-thai": [
+        "gloves",
+        "hand-wraps",
+        "shorts",
+        "shin-guards",
+        "knee-pads",
+        "elbow-pads",
+        "mouthguard",
+        "groin",
+        "headgear",
+        "gym-bag",
+        "towel",
+        "care",
+        "recovery",
+        "thai-pads"
+      ],
+      "boxing": [
+        "gloves",
+        "hand-wraps",
+        "mouthguard",
+        "groin",
+        "headgear",
+        "gym-bag",
+        "towel",
+        "care",
+        "recovery"
+      ],
+      "mma": [
+        "mma-gloves",
+        "shorts",
+        "rashguard",
+        "shin-guards",
+        "mouthguard",
+        "groin",
+        "headgear",
+        "gym-bag",
+        "towel",
+        "care",
+        "recovery"
+      ],
+      "bjj": [
+        "gi",
+        "rashguard",
+        "belt",
+        "mouthguard",
+        "gym-bag",
+        "towel",
+        "care",
+        "recovery"
+      ]
+    },
+    "suppressWhenOwned": {
+      "gloves": "gloves",
+      "hand-wraps": "wraps",
+      "gym-bag": "bag",
+      "mma-gloves": "mma-gloves",
+      "gi": "gi",
+      "rashguard": "rashguard"
+    },
+    "alternateLimit": 2
+  },
+  "tips": [
+    {
+      "id": "gloves-tip",
+      "title": "Gloves",
+      "slot": "gloves",
+      "section": "train",
+      "sort": 10,
+      "fallbackFor": "gloves",
+      "hideWhenOwned": "gloves",
+      "sports": [
+        "muay-thai",
+        "boxing"
+      ],
+      "levels": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "note": "Use a glove your gym is happy with. 16 oz is the usual sparring size, and Velcro is the practical choice until you're competing."
+    },
+    {
+      "id": "hand-wraps",
+      "title": "Hand wraps",
+      "slot": "hand-wraps",
+      "section": "train",
+      "sort": 20,
+      "fallbackFor": "hand-wraps",
+      "hideWhenOwned": "wraps",
+      "sports": [
+        "muay-thai",
+        "boxing"
+      ],
+      "levels": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "note": "Cotton wraps, usually 180 inches, so the wrist and knuckles are actually covered. Wash them after every session.",
+      "notesBySport": {
+        "boxing": "A longer Mexican-style cotton wrap gives you more wrist. Wash them after every session so the sweat stays out of your gloves."
+      }
+    },
+    {
+      "id": "shin-guards",
+      "title": "Shin guards",
+      "slot": "shin-guards",
+      "section": "train",
+      "sort": 30,
+      "hideWhenOwned": "shins",
+      "sports": [
+        "muay-thai",
+        "mma"
+      ],
+      "levels": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "note": "Get guards that cover the instep. Velcro is easier for class than laces. Ask your gym before you buy a competition pair. After training, wipe the lining and let them dry before they go back in the bag."
+    },
+    {
+      "id": "mouthguard",
+      "title": "Mouthguard",
+      "slot": "mouthguard",
+      "section": "train",
+      "sort": 40,
+      "fallbackFor": "mouthguard",
+      "hideWhenOwned": "mouthguard",
+      "sports": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levels": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "note": "Get a boil-and-bite before you spar.",
+      "notesByLevel": {
+        "new": "Skip this until your coach clears you to spar. When you get one, wash it, let it dry completely, and don't store it wet."
+      }
+    },
+    {
+      "id": "headgear",
+      "title": "Headgear",
+      "slot": "headgear",
+      "section": "train",
+      "sort": 50,
+      "hideWhenOwned": "headgear",
+      "sports": [
+        "muay-thai",
+        "boxing",
+        "mma"
+      ],
+      "levels": [
+        "regular",
+        "competing"
+      ],
+      "note": "Sparring and most amateur shows expect headgear. Buy the model your coach approves. Fit and the gym's rules matter more than a brand. Let it dry open after you use it."
+    },
+    {
+      "id": "gym-bag",
+      "title": "Gym bag",
+      "slot": "gym-bag",
+      "section": "train",
+      "sort": 60,
+      "fallbackFor": "gym-bag",
+      "hideWhenOwned": "bag",
+      "sports": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levels": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "note": "Choose a bag you can leave open. Don't zip wet gloves and shin guards inside and forget them."
+    },
+    {
+      "id": "bag-habit",
+      "title": "Bag habit",
+      "slot": "gym-bag",
+      "section": "care",
+      "sort": 5,
+      "showWhenOwned": "bag",
+      "sports": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levels": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "note": "Empty it after class. Wet gloves and shin guards left zipped up are how a bag starts to smell."
+    },
+    {
+      "id": "mma-gloves-tip",
+      "title": "MMA gloves",
+      "slot": "mma-gloves",
+      "section": "train",
+      "sort": 10,
+      "fallbackFor": "mma-gloves",
+      "hideWhenOwned": "mma-gloves",
+      "sports": [
+        "mma"
+      ],
+      "levels": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "note": "Get open-finger MMA gloves, not boxing gloves. 4 oz to 7 oz is the usual sparring range. Ask your gym before you buy a fight pair."
+    },
+    {
+      "id": "gi-tip",
+      "title": "Gi",
+      "slot": "gi",
+      "section": "train",
+      "sort": 12,
+      "fallbackFor": "gi",
+      "hideWhenOwned": "gi",
+      "sports": [
+        "bjj"
+      ],
+      "levels": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "note": "A plain cotton or pearl-weave gi that your academy allows. Ask about color and patches before you buy."
+    },
+    {
+      "id": "rashguard-tip",
+      "title": "Rash guard",
+      "slot": "rashguard",
+      "section": "train",
+      "sort": 18,
+      "fallbackFor": "rashguard",
+      "hideWhenOwned": "rashguard",
+      "sports": [
+        "bjj"
+      ],
+      "levels": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "note": "A snug short-sleeve rash guard for no-gi, and under the gi if your gym wants one."
+    },
+    {
+      "id": "ua-storm",
+      "title": "Under Armour Storm",
+      "slot": "bag-note",
+      "category": "No link",
+      "section": "train",
+      "sort": 61,
+      "showWith": "gym-bag",
+      "checklist": false,
+      "sports": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levels": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "note": "A duffel that converts to a backpack. The bag Alby used longest. No affiliate link for it."
+    }
+  ],
+  "products": [
+    {
+      "id": "boon-bgvbk-classic-velcro-glove-black-white",
+      "product_name": "Boon BGVBK Classic Velcro Glove (Black & White)",
+      "brand": "Boon",
+      "category": "Boxing gloves",
+      "store": "Boon Sport",
+      "url": "https://www.boonsport.com/products/bgvbk-velcro-glove-black-white-1?variant=41799147205",
+      "needs_tag": false,
+      "buttonLabel": "View at Boon",
+      "slot": "gloves",
+      "sportTags": [
+        "muay-thai",
+        "boxing"
+      ],
+      "levelTags": [
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 20,
+      "sort": 10,
+      "note": "Listed in the Combat Culture glove finder."
+    },
+    {
+      "id": "boon-bgvr-classic-velcro-glove-red-white",
+      "product_name": "Boon BGVR Classic Velcro Glove (Red & White)",
+      "brand": "Boon",
+      "category": "Boxing gloves",
+      "store": "Boon Sport",
+      "url": "https://www.boonsport.com/collections/frontpage/products/velcro-glove",
+      "needs_tag": false,
+      "buttonLabel": "View at Boon",
+      "slot": "gloves",
+      "sportTags": [
+        "muay-thai",
+        "boxing"
+      ],
+      "levelTags": [
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 20,
+      "sort": 10,
+      "note": "Listed in the Combat Culture glove finder."
+    },
+    {
+      "id": "casanova-premium-boxing-gloves",
+      "product_name": "Casanova Premium Boxing Gloves",
+      "brand": "Casanova",
+      "category": "Boxing gloves",
+      "store": "The Boxr Shop",
+      "url": "https://theboxrshop.com/products/casanova-premium-boxing-gloves-2",
+      "needs_tag": false,
+      "buttonLabel": "View at The Boxr Shop",
+      "slot": "gloves",
+      "sportTags": [
+        "muay-thai",
+        "boxing"
+      ],
+      "levelTags": [
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 20,
+      "sort": 10,
+      "note": "Listed in the Combat Culture glove finder."
+    },
+    {
+      "id": "cleto-reyes-traditional-training-gloves-lace",
+      "product_name": "Cleto Reyes Traditional Training Gloves (lace)",
+      "brand": "Cleto Reyes",
+      "category": "Boxing gloves",
+      "store": "Cleto Reyes",
+      "url": "https://cletoreyesboxing.com/product/cleto-reyes-traditional-training-gloves/",
+      "needs_tag": false,
+      "buttonLabel": "View at Cleto Reyes",
+      "slot": "gloves",
+      "sportTags": [
+        "muay-thai",
+        "boxing"
+      ],
+      "levelTags": [
+        "regular",
+        "competing"
+      ],
+      "priceTier": "premium",
+      "priority": 84,
+      "sort": 10,
+      "note": "Lace-up training gloves from the glove finder. A premium Mexican-style pair.",
+      "bestFor": "Mexican training glove"
+    },
+    {
+      "id": "combat-corner-cream-tj1-boxing-gloves",
+      "product_name": "Combat Corner Cream TJ1 Boxing Gloves",
+      "brand": "Combat Corner",
+      "category": "Boxing gloves",
+      "store": "Combat Corner",
+      "url": "https://combatcorner.com/products/cream-tj1-boxing-gloves-black",
+      "needs_tag": false,
+      "buttonLabel": "View at Combat Corner",
+      "slot": "gloves",
+      "sportTags": [
+        "muay-thai",
+        "boxing"
+      ],
+      "levelTags": [
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 20,
+      "sort": 10,
+      "note": "Listed in the Combat Culture glove finder."
+    },
+    {
+      "id": "fairtex-bgv1-muay-thai-boxing-glove-solid-colors",
+      "product_name": "Fairtex BGV1 Muay Thai Boxing Glove - Solid Colors",
+      "brand": "Fairtex",
+      "category": "Boxing gloves",
+      "store": "Fairtex Store (US)",
+      "url": "https://fairtexstore.com/products/fairtex-bgv1-muay-thai-boxing-glove?sca_ref=12268103.XnuJLUtQC8",
+      "needs_tag": false,
+      "buttonLabel": "View at Fairtex",
+      "slot": "gloves",
+      "group": "fairtex-bgv1",
+      "sportTags": [
+        "muay-thai"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 99,
+      "sort": 10,
+      "note": "The same BGV1, on the Fairtex store.",
+      "bestFor": "Same glove, direct",
+      "sourceArticles": [
+        {
+          "postId": 883,
+          "title": "Best Muay Thai Gloves for Beginners",
+          "url": "https://combatcultureusa.com/best-muay-thai-gloves-for-beginners/"
+        },
+        {
+          "postId": 889,
+          "title": "Best Muay Thai Gloves for Sparring",
+          "url": "https://combatcultureusa.com/best-muay-thai-gloves-for-sparring-2026/"
+        }
+      ]
+    },
+    {
+      "id": "fairtex-bgv1-universal-tight-fit-gloves",
+      "product_name": "Fairtex BGV1 Universal Tight-Fit Gloves",
+      "brand": "Fairtex",
+      "category": "Boxing gloves",
+      "store": "Fairtex (fairtex.com)",
+      "url": "https://www.fairtex.com/products/fairtex-boxing-gloves-universal-tight-fit-design",
+      "needs_tag": false,
+      "buttonLabel": "View at Fairtex",
+      "slot": "gloves",
+      "sportTags": [
+        "muay-thai",
+        "boxing"
+      ],
+      "levelTags": [
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 20,
+      "sort": 10,
+      "note": "Listed in the Combat Culture glove finder."
+    },
+    {
+      "id": "fairtex-bgv14-black",
+      "product_name": "Fairtex BGV14 (Black)",
+      "brand": "Fairtex",
+      "category": "Boxing gloves",
+      "store": "Fairtex Store (US)",
+      "url": "https://fairtexstore.com/en-us/collections/fairtex-muay-thai-gloves/products/fairtex-bgv14-black-muay-thai-boxing-glove-1",
+      "needs_tag": false,
+      "buttonLabel": "View at Fairtex",
+      "slot": "gloves",
+      "sportTags": [
+        "muay-thai",
+        "boxing"
+      ],
+      "levelTags": [
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 20,
+      "sort": 10,
+      "note": "Listed in the Combat Culture glove finder."
+    },
+    {
+      "id": "fairtex-bgv9-heavy-hitter-s-mexican-style-boxing-gloves",
+      "product_name": "Fairtex BGV9 Heavy Hitter's Mexican Style Boxing Gloves",
+      "brand": "Fairtex",
+      "category": "Boxing gloves",
+      "store": "Fairtex (fairtex.com)",
+      "url": "https://www.fairtex.com/products/heavy-hitter-s-gloves-mexican-style",
+      "needs_tag": false,
+      "buttonLabel": "View at Fairtex",
+      "slot": "gloves",
+      "sportTags": [
+        "muay-thai",
+        "boxing"
+      ],
+      "levelTags": [
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 20,
+      "sort": 10,
+      "note": "Listed in the Combat Culture glove finder."
+    },
+    {
+      "id": "fly-superloop-x-gloves-red",
+      "product_name": "FLY Superloop X Gloves (Red)",
+      "brand": "Fly",
+      "category": "Boxing gloves",
+      "store": "Fly Sports",
+      "url": "https://flysportsuk.com/en-us/collections/all-equipment/products/superloop-x-red",
+      "needs_tag": false,
+      "buttonLabel": "View at Fly",
+      "slot": "gloves",
+      "sportTags": [
+        "muay-thai",
+        "boxing"
+      ],
+      "levelTags": [
+        "regular",
+        "competing"
+      ],
+      "priceTier": "premium",
+      "priority": 68,
+      "sort": 10,
+      "note": "A premium training glove from the glove finder."
+    },
+    {
+      "id": "hit-n-move-all-day-pro-balance-12-oz-hook-and-loop",
+      "product_name": "Hit N Move All Day Pro Balance 12 oz (Hook and Loop)",
+      "brand": "HitnMove",
+      "category": "Boxing gloves",
+      "store": "Hit N Move",
+      "url": "https://hitnmove.com/products/all-day-pro-balance-12-oz-hook-and-loop",
+      "needs_tag": false,
+      "buttonLabel": "View at Hit N Move",
+      "slot": "gloves",
+      "sportTags": [
+        "muay-thai",
+        "boxing"
+      ],
+      "levelTags": [
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 20,
+      "sort": 10,
+      "note": "Listed in the Combat Culture glove finder."
+    },
+    {
+      "id": "hit-n-move-suvari-horse-hair-boxing-gloves-lace-up",
+      "product_name": "Hit N Move Suvari Horse Hair Boxing Gloves (Lace Up)",
+      "brand": "HitnMove",
+      "category": "Boxing gloves",
+      "store": "Hit N Move",
+      "url": "https://hitnmove.com/products/horse-hair-gloves-lace-up",
+      "needs_tag": false,
+      "buttonLabel": "View at Hit N Move",
+      "slot": "gloves",
+      "sportTags": [
+        "muay-thai",
+        "boxing"
+      ],
+      "levelTags": [
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 20,
+      "sort": 10,
+      "note": "Listed in the Combat Culture glove finder."
+    },
+    {
+      "id": "isami-muay-thai-training-gloves-thai-boxing-gloves",
+      "product_name": "Isami Muay Thai Training Gloves (Thai Boxing Gloves)",
+      "brand": "Isami",
+      "category": "Boxing gloves",
+      "store": "ChokeSports",
+      "url": "https://www.chokesports.com/products/thai-boxing-gloves",
+      "needs_tag": false,
+      "buttonLabel": "View at ChokeSports",
+      "slot": "gloves",
+      "sportTags": [
+        "muay-thai",
+        "boxing"
+      ],
+      "levelTags": [
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 20,
+      "sort": 10,
+      "note": "Listed in the Combat Culture glove finder."
+    },
+    {
+      "id": "isami-pro-boxing-gloves",
+      "product_name": "Isami Pro Boxing Gloves",
+      "brand": "Isami",
+      "category": "Boxing gloves",
+      "store": "ChokeSports",
+      "url": "https://www.chokesports.com/products/isami-pro-boxing-gloves",
+      "needs_tag": false,
+      "buttonLabel": "View at ChokeSports",
+      "slot": "gloves",
+      "sportTags": [
+        "muay-thai",
+        "boxing"
+      ],
+      "levelTags": [
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 20,
+      "sort": 10,
+      "note": "Listed in the Combat Culture glove finder."
+    },
+    {
+      "id": "phenom-sg-210s-pro-sparring-gloves",
+      "product_name": "Phenom SG-210S Pro Sparring Gloves",
+      "brand": "Phenom",
+      "category": "Boxing gloves",
+      "store": "Phenom Boxing",
+      "url": "https://phenomboxing.com/products/sg-210s-pro-sparring-gloves",
+      "needs_tag": false,
+      "buttonLabel": "View at Phenom",
+      "slot": "gloves",
+      "sportTags": [
+        "boxing"
+      ],
+      "levelTags": [
+        "regular",
+        "competing"
+      ],
+      "priceTier": "premium",
+      "priority": 86,
+      "sort": 10,
+      "note": "A pro sparring glove from the glove finder.",
+      "bestFor": "Pro sparring"
+    },
+    {
+      "id": "prize-ring-professional-sx-slim-style-boxing-gloves",
+      "product_name": "Prize Ring Professional SX (slim style) Boxing Gloves",
+      "brand": "Prize Ring",
+      "category": "Boxing gloves",
+      "store": "Prize Ring Sports",
+      "url": "https://www.prizeringsports.com/product-page/professional-sx-flat-style-boxing-gloves-black-10oz-14oz",
+      "needs_tag": false,
+      "buttonLabel": "View at Prize Ring",
+      "slot": "gloves",
+      "sportTags": [
+        "muay-thai",
+        "boxing"
+      ],
+      "levelTags": [
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 20,
+      "sort": 10,
+      "note": "Listed in the Combat Culture glove finder."
+    },
+    {
+      "id": "pro-mex-professional-training-gloves-3-0-via-title",
+      "product_name": "Pro Mex Professional Training Gloves 3.0 (via TITLE)",
+      "brand": "Pro Mex",
+      "category": "Boxing gloves",
+      "store": "TITLE Boxing",
+      "url": "https://www.titleboxing.com/products/pro-mex-professional-training-gloves-3-0",
+      "needs_tag": false,
+      "buttonLabel": "View at TITLE",
+      "slot": "gloves",
+      "sportTags": [
+        "muay-thai",
+        "boxing"
+      ],
+      "levelTags": [
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 20,
+      "sort": 10,
+      "note": "Listed in the Combat Culture glove finder."
+    },
+    {
+      "id": "seyer-boxing-gloves-lace-up",
+      "product_name": "Seyer Boxing Gloves (lace-up)",
+      "brand": "Seyer",
+      "category": "Boxing gloves",
+      "store": "RingKong",
+      "url": "https://ringkong.com/products/seyer-boxing-gloves",
+      "needs_tag": false,
+      "discount_code": "COMBATCULTURE5",
+      "buttonLabel": "View at RingKong",
+      "slot": "gloves",
+      "sportTags": [
+        "boxing"
+      ],
+      "levelTags": [
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 58,
+      "sort": 10,
+      "note": "Lace-up boxing gloves from the glove finder.",
+      "bestFor": "Lace-up boxing"
+    },
+    {
+      "id": "super-pro-combat-gear-legend-leather-kickboxing-gloves",
+      "product_name": "Super Pro Combat Gear Legend Leather Kickboxing Gloves",
+      "brand": "Super Pro",
+      "category": "Boxing gloves",
+      "store": "Sportsyours",
+      "url": "https://sportsyours.com/collections/boxing-gloves/products/super-pro-combat-gear-legend-leather-kickboxing-gloves",
+      "needs_tag": false,
+      "buttonLabel": "View at Sportsyours",
+      "slot": "gloves",
+      "sportTags": [
+        "muay-thai",
+        "boxing"
+      ],
+      "levelTags": [
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 20,
+      "sort": 10,
+      "note": "Listed in the Combat Culture glove finder."
+    },
+    {
+      "id": "title-classic-pro-style-training-gloves-3-0",
+      "product_name": "TITLE Classic Pro Style Training Gloves 3.0",
+      "brand": "TITLE",
+      "category": "Boxing gloves",
+      "store": "TITLE Boxing",
+      "url": "https://www.titleboxing.com/products/title-classic-pro-style-training-gloves-3-0",
+      "needs_tag": false,
+      "buttonLabel": "View at TITLE",
+      "slot": "gloves",
+      "sportTags": [
+        "muay-thai",
+        "boxing"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "budget",
+      "priority": 55,
+      "sort": 10,
+      "note": "A straightforward training glove from the glove finder. A practical step once the cheapest pair isn't enough.",
+      "bestFor": "Everyday training"
+    },
+    {
+      "id": "thaismai-bg121-lace-up-gloves-red-white",
+      "product_name": "ThaiSmai BG121 Lace-Up Gloves (Red/White)",
+      "brand": "Thaismai",
+      "category": "Boxing gloves",
+      "store": "BKK Muay Thai Store",
+      "url": "https://bkkmuaythaistore.com/products/thaismai-bg121-lace-up-gloves-red-white",
+      "needs_tag": false,
+      "buttonLabel": "View at BKK Muay Thai",
+      "slot": "gloves",
+      "sportTags": [
+        "muay-thai",
+        "boxing"
+      ],
+      "levelTags": [
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 20,
+      "sort": 10,
+      "note": "Listed in the Combat Culture glove finder."
+    },
+    {
+      "id": "topboxer-alien-black",
+      "product_name": "TopBoxer Alien (Black)",
+      "brand": "TopBoxer",
+      "category": "Boxing gloves",
+      "store": "TopBoxer",
+      "url": "https://topboxer.com/products/alien-black",
+      "needs_tag": false,
+      "discount_code": "COMBATCULTURE5",
+      "buttonLabel": "View at TopBoxer",
+      "slot": "gloves",
+      "sportTags": [
+        "muay-thai",
+        "boxing"
+      ],
+      "levelTags": [
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 52,
+      "sort": 10,
+      "note": "A firmer bag glove from the glove guides.",
+      "bestFor": "Firm bag glove"
+    },
+    {
+      "id": "topboxer-win1-black",
+      "product_name": "TopBoxer Win1 (Black)",
+      "brand": "TopBoxer",
+      "category": "Boxing gloves",
+      "store": "TopBoxer",
+      "url": "https://topboxer.com/products/win1-black",
+      "needs_tag": false,
+      "discount_code": "COMBATCULTURE5",
+      "buttonLabel": "View at TopBoxer",
+      "slot": "gloves",
+      "sportTags": [
+        "muay-thai",
+        "boxing"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 80,
+      "sort": 10,
+      "note": "The softer sparring glove from the glove guides. A good step when you're sparring regularly.",
+      "bestFor": "Sparring"
+    },
+    {
+      "id": "winning-ms-400-12-oz-velcro-boxing-gloves",
+      "product_name": "Winning MS-400 12 oz Velcro Boxing Gloves",
+      "brand": "Winning",
+      "category": "Boxing gloves",
+      "store": "Winning USA store",
+      "url": "https://store.winning-usa.com/product15.html",
+      "needs_tag": false,
+      "buttonLabel": "View at Winning",
+      "slot": "gloves",
+      "sportTags": [
+        "muay-thai",
+        "boxing"
+      ],
+      "levelTags": [
+        "competing"
+      ],
+      "priceTier": "premium",
+      "priority": 110,
+      "sort": 10,
+      "note": "The 12 oz Velcro Winning pair from the gym bag video. A premium sparring glove, not a bag glove.",
+      "bestFor": "Premium sparring"
+    },
+    {
+      "id": "adidas-tilt-350-pro-training-gloves-hook-loop",
+      "product_name": "adidas Tilt 350 Pro Training Gloves (Hook & Loop)",
+      "brand": "adidas",
+      "category": "Boxing gloves",
+      "store": "adidas Combat Sports",
+      "url": "https://us.adidascombatsports.com/products/tilt-350-pro-training-gloves-hook-loop",
+      "needs_tag": false,
+      "buttonLabel": "View at adidas",
+      "slot": "gloves",
+      "sportTags": [
+        "muay-thai",
+        "boxing"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "budget",
+      "priority": 45,
+      "sort": 10,
+      "note": "Hook-and-loop training gloves from the glove finder.",
+      "bestFor": "Hook and loop training"
+    },
+    {
+      "id": "fairtex-bgv1-leather-muay-thai-boxing-gloves",
+      "product_name": "Fairtex BGV1 Leather Muay Thai Boxing Gloves, Black 16 oz",
+      "brand": "Fairtex",
+      "category": "Boxing gloves",
+      "store": "Amazon",
+      "url": "https://link.amazon/B0dm3Aoq8",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "gloves",
+      "group": "fairtex-bgv1",
+      "sportTags": [
+        "muay-thai"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 100,
+      "sort": 10,
+      "note": "The one-glove pick for Muay Thai: pads, the heavy bag, sparring, and clinch. The hand compartment is a little roomier, which fits wraps and makes clinching easier.",
+      "bestFor": "One glove for everything",
+      "priceNote": "$139",
+      "sourceArticles": [
+        {
+          "postId": 883,
+          "title": "Best Muay Thai Gloves for Beginners",
+          "url": "https://combatcultureusa.com/best-muay-thai-gloves-for-beginners/"
+        },
+        {
+          "postId": 889,
+          "title": "Best Muay Thai Gloves for Sparring",
+          "url": "https://combatcultureusa.com/best-muay-thai-gloves-for-sparring-2026/"
+        }
+      ]
+    },
+    {
+      "id": "rdx-pro-training-sparring-boxing-gloves",
+      "product_name": "RDX Pro Training / Sparring Boxing Gloves",
+      "brand": "RDX",
+      "category": "Boxing gloves",
+      "store": "Amazon",
+      "url": "https://amzn.to/4yZeVyu",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "gloves",
+      "sportTags": [
+        "muay-thai",
+        "boxing"
+      ],
+      "levelTags": [
+        "new"
+      ],
+      "priceTier": "budget",
+      "priority": 90,
+      "sort": 10,
+      "note": "The beginner guide's budget pick if you're trying the sport. The padding is fairly stiff and they won't last forever. Their job is to get you training while you decide whether you'll stick with it.",
+      "bestFor": "Trying the sport",
+      "priceNote": "Around $30",
+      "sourceArticles": [
+        {
+          "postId": 883,
+          "title": "Best Muay Thai Gloves for Beginners",
+          "url": "https://combatcultureusa.com/best-muay-thai-gloves-for-beginners/"
+        }
+      ]
+    },
+    {
+      "id": "rival-rb50-intelli-shock-compact-bag-gloves",
+      "product_name": "Rival RB50 Intelli-Shock Compact Bag Gloves",
+      "brand": "Rival",
+      "category": "Boxing gloves",
+      "store": "Amazon",
+      "url": "https://amzn.to/3V4tvpN",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "gloves",
+      "sportTags": [
+        "muay-thai",
+        "boxing"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 70,
+      "sort": 10,
+      "note": "Compact, lightweight, and responsive on the heavy bag and pads, with excellent wrist support. Not a dedicated sparring glove. One of the best values in the glove guides.",
+      "bestFor": "Bag and pad work",
+      "priceNote": "Around $75",
+      "extraNotes": [
+        {
+          "sports": [
+            "boxing"
+          ],
+          "levels": [
+            "regular",
+            "competing"
+          ],
+          "text": "For sparring, use a different pair and check it with your coach. This pick is the bag and pad glove."
+        }
+      ],
+      "sourceArticles": [
+        {
+          "postId": 883,
+          "title": "Best Muay Thai Gloves for Beginners",
+          "url": "https://combatcultureusa.com/best-muay-thai-gloves-for-beginners/"
+        },
+        {
+          "postId": 895,
+          "title": "Best Boxing Gloves for Bag Work",
+          "url": "https://combatcultureusa.com/best-boxing-gloves-for-bag-work-2026/"
+        },
+        {
+          "postId": 901,
+          "title": "Best Muay Thai Gloves",
+          "url": "https://combatcultureusa.com/best-muay-thai-gloves/"
+        }
+      ]
+    },
+    {
+      "id": "cleto-reyes-black-mamba-mma-training-gloves",
+      "product_name": "Cleto Reyes Black Mamba MMA Training Gloves",
+      "brand": "Cleto Reyes",
+      "category": "MMA gloves",
+      "store": "Cleto Reyes",
+      "url": "https://cletoreyesboxing.com/product/black-mamba-mma-training-gloves/",
+      "needs_tag": false,
+      "buttonLabel": "View at Cleto Reyes",
+      "slot": "mma-gloves",
+      "sportTags": [
+        "mma"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 40,
+      "sort": 10,
+      "note": "Open-finger training gloves from the glove finder.",
+      "bestFor": "MMA training"
+    },
+    {
+      "id": "fairtex-fgv18-super-sparring-grappling-gloves",
+      "product_name": "Fairtex FGV18 Super Sparring Grappling Gloves",
+      "brand": "Fairtex",
+      "category": "MMA gloves",
+      "store": "Fairtex (fairtex.com)",
+      "url": "https://www.fairtex.com/products/super-sparring-grappling-gloves",
+      "needs_tag": false,
+      "buttonLabel": "View at Fairtex",
+      "slot": "mma-gloves",
+      "sportTags": [
+        "mma"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 50,
+      "sort": 10,
+      "note": "Open-finger sparring gloves from the glove finder.",
+      "bestFor": "MMA sparring"
+    },
+    {
+      "id": "isami-pounding-gloves",
+      "product_name": "Isami Pounding Gloves",
+      "brand": "Isami",
+      "category": "MMA gloves",
+      "store": "ChokeSports",
+      "url": "https://www.chokesports.com/products/isami-pounding-gloves",
+      "needs_tag": false,
+      "buttonLabel": "View at ChokeSports",
+      "slot": "mma-gloves",
+      "sportTags": [
+        "mma"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 30,
+      "sort": 10,
+      "note": "Open-finger gloves from the glove finder."
+    },
+    {
+      "id": "onx-freedom-250-red-white-blue-premium-mma-sparring-gloves",
+      "product_name": "ONX Freedom 250 Red, White & Blue Premium MMA Sparring Gloves",
+      "brand": "ONX Sports",
+      "category": "MMA gloves",
+      "store": "ONX Sports",
+      "url": "https://onxsports.com/products/products-red-white-blue-sparring-gloves",
+      "needs_tag": false,
+      "buttonLabel": "View at ONX",
+      "slot": "mma-gloves",
+      "sportTags": [
+        "mma"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 20,
+      "sort": 10,
+      "note": "Open-finger sparring gloves from the glove finder."
+    },
+    {
+      "id": "title-mexican-style-180-hand-wraps",
+      "product_name": "TITLE Mexican Style 180\" Hand Wraps",
+      "brand": "TITLE",
+      "category": "Hand wraps",
+      "store": "TITLE Boxing",
+      "url": "https://www.titleboxing.com/title-mexican-style-hand-wraps",
+      "needs_tag": false,
+      "buttonLabel": "View at TITLE",
+      "slot": "hand-wraps",
+      "sportTags": [
+        "muay-thai",
+        "boxing"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "budget",
+      "priority": 50,
+      "sort": 20,
+      "note": "180-inch Mexican-style cotton wraps from the gym bag video. Wash them after every session so sweat stays out of the gloves."
+    },
+    {
+      "id": "shock-doctor-gel-max-mouthguard",
+      "product_name": "Shock Doctor Gel Max Mouthguard",
+      "brand": "Shock Doctor",
+      "category": "Mouthguards",
+      "store": "Shock Doctor",
+      "url": "https://www.shockdoctor.com/collections/mouthguards/products/gel-max-mouthguard",
+      "needs_tag": false,
+      "buttonLabel": "View at Shock Doctor",
+      "slot": "mouthguard",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "regular",
+        "competing"
+      ],
+      "priceTier": "budget",
+      "priority": 80,
+      "sort": 40,
+      "note": "The mouthguard from the gym bag video. Boil it before you spar."
+    },
+    {
+      "id": "shock-doctor-mouthguard-case",
+      "product_name": "Shock Doctor Mouthguard Case",
+      "brand": "Shock Doctor",
+      "category": "Mouthguards",
+      "store": "Amazon",
+      "url": "https://amzn.to/46Hmiyv",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "mouthguard",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "regular",
+        "competing"
+      ],
+      "priceTier": "budget",
+      "priority": 40,
+      "sort": 40,
+      "note": "Rinse the guard, let it dry completely, then keep it in a ventilated hard case. A sealed plastic bag is only a temporary fix.",
+      "alsoWhenOwned": "mouthguard",
+      "sourceArticles": [
+        {
+          "postId": 1233,
+          "title": "How to Clean Muay Thai Gear",
+          "url": "https://combatcultureusa.com/how-to-clean-muay-thai-gear/"
+        }
+      ]
+    },
+    {
+      "id": "aqua-training-bag-21-190-lb-heavy-punching-bag",
+      "product_name": "Aqua Training Bag 21\" 190 lb Heavy Punching Bag",
+      "brand": "Aqua Training Bag",
+      "category": "Heavy bags & training bags",
+      "store": "Amazon",
+      "url": "https://amzn.to/3r8hPjU",
+      "needs_tag": true,
+      "buttonLabel": "View on Amazon",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 10,
+      "sort": 10,
+      "note": "From the home-gym setup videos. It isn't part of the gym bag, so it stays in the catalog until you assign a slot."
+    },
+    {
+      "id": "everlast-powercore-freestanding-punch-bag",
+      "product_name": "Everlast PowerCore Freestanding Punch Bag",
+      "brand": "Everlast",
+      "category": "Heavy bags & training bags",
+      "store": "Amazon",
+      "url": "https://amzn.to/3KjIdPc",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 10,
+      "sort": 10,
+      "note": "From the home-gym setup videos. It isn't part of the gym bag, so it stays in the catalog until you assign a slot."
+    },
+    {
+      "id": "fairtex-hb6-banana-muay-thai-heavy-bag",
+      "product_name": "Fairtex HB6 Banana Muay Thai Heavy Bag",
+      "brand": "Fairtex",
+      "category": "Heavy bags & training bags",
+      "store": "Amazon",
+      "url": "https://amzn.to/3Kg6khK",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 10,
+      "sort": 10,
+      "note": "From the home-gym setup videos. It isn't part of the gym bag, so it stays in the catalog until you assign a slot."
+    },
+    {
+      "id": "innolife-wall-mount-uppercut-heavy-bag",
+      "product_name": "INNOLIFE Wall-Mount Uppercut Heavy Bag",
+      "brand": "INNOLIFE",
+      "category": "Heavy bags & training bags",
+      "store": "Amazon",
+      "url": "https://amzn.to/3DKZkqE",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 10,
+      "sort": 10,
+      "note": "From the home-gym setup videos. It isn't part of the gym bag, so it stays in the catalog until you assign a slot."
+    },
+    {
+      "id": "pro-impact-genuine-leather-speed-bag",
+      "product_name": "Pro Impact Genuine Leather Speed Bag",
+      "brand": "Pro Impact",
+      "category": "Heavy bags & training bags",
+      "store": "Amazon",
+      "url": "https://amzn.to/3Kob4kW",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 10,
+      "sort": 10,
+      "note": "From the home-gym setup videos. It isn't part of the gym bag, so it stays in the catalog until you assign a slot."
+    },
+    {
+      "id": "ring-to-cage-tear-drop-heavy-bag-unfilled",
+      "product_name": "Ring to Cage Tear Drop Heavy Bag (unfilled)",
+      "brand": "Ring to Cage",
+      "category": "Heavy bags & training bags",
+      "store": "Amazon",
+      "url": "https://amzn.to/3LKbdzT",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 10,
+      "sort": 10,
+      "note": "From the home-gym setup videos. It isn't part of the gym bag, so it stays in the catalog until you assign a slot."
+    },
+    {
+      "id": "ringside-100-lb-powerhide-heavy-bag",
+      "product_name": "Ringside 100 lb Powerhide Heavy Bag",
+      "brand": "Ringside",
+      "category": "Heavy bags & training bags",
+      "store": "Amazon",
+      "url": "https://amzn.to/3ufsGKH",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 10,
+      "sort": 10,
+      "note": "From the home-gym setup videos. It isn't part of the gym bag, so it stays in the catalog until you assign a slot."
+    },
+    {
+      "id": "ringside-leather-boxing-double-end-bag",
+      "product_name": "Ringside Leather Boxing Double End Bag",
+      "brand": "Ringside",
+      "category": "Heavy bags & training bags",
+      "store": "Amazon",
+      "url": "https://amzn.to/3sLLzUZ",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 10,
+      "sort": 10,
+      "note": "From the home-gym setup videos. It isn't part of the gym bag, so it stays in the catalog until you assign a slot."
+    },
+    {
+      "id": "tech-tools-punching-bag-with-stand-cobra-reflex-bag",
+      "product_name": "Tech Tools Punching Bag with Stand (cobra/reflex bag)",
+      "brand": "Tech Tools",
+      "category": "Heavy bags & training bags",
+      "store": "Amazon",
+      "url": "https://amzn.to/3KfUKTi",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 10,
+      "sort": 10,
+      "note": "From the home-gym setup videos. It isn't part of the gym bag, so it stays in the catalog until you assign a slot."
+    },
+    {
+      "id": "bwnt-soft-cotton-rope-32-ft-slip-line",
+      "product_name": "BWNT Soft Cotton Rope 32 ft (slip line)",
+      "brand": "BWNT",
+      "category": "Reflex & coordination trainers",
+      "store": "Amazon",
+      "url": "https://amzn.to/3Ki0XhG",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 10,
+      "sort": 10,
+      "note": "From the home-gym setup videos. It isn't part of the gym bag, so it stays in the catalog until you assign a slot."
+    },
+    {
+      "id": "champs-mma-boxing-reflex-ball-set",
+      "product_name": "Champs MMA Boxing Reflex Ball Set",
+      "brand": "Champs MMA",
+      "category": "Reflex & coordination trainers",
+      "store": "Amazon",
+      "url": "https://amzn.to/3CkhgaZ",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 10,
+      "sort": 10,
+      "note": "From the home-gym setup videos. It isn't part of the gym bag, so it stays in the catalog until you assign a slot."
+    },
+    {
+      "id": "innolife-wall-mount-boxing-speed-trainer-spinning-bar-spar-bar",
+      "product_name": "INNOLIFE Wall-Mount Boxing Speed Trainer Spinning Bar (spar bar)",
+      "brand": "INNOLIFE",
+      "category": "Reflex & coordination trainers",
+      "store": "Amazon",
+      "url": "https://amzn.to/3sKxlUa",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 10,
+      "sort": 10,
+      "note": "From the home-gym setup videos. It isn't part of the gym bag, so it stays in the catalog until you assign a slot."
+    },
+    {
+      "id": "bala-bangles-wrist-ankle-weights-1-lb-set-of-2",
+      "product_name": "Bala Bangles Wrist & Ankle Weights 1 lb, set of 2",
+      "brand": "Bala",
+      "category": "Conditioning & fitness",
+      "store": "Amazon",
+      "url": "https://amzn.to/3vKsvbG",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 10,
+      "sort": 10,
+      "note": "From the home-gym setup videos. It isn't part of the gym bag, so it stays in the catalog until you assign a slot."
+    },
+    {
+      "id": "fitvids-1-2-exercise-yoga-mat",
+      "product_name": "Fitvids 1/2\" Exercise Yoga Mat",
+      "brand": "Fitvids",
+      "category": "Conditioning & fitness",
+      "store": "Amazon",
+      "url": "https://amzn.to/3CgLXxI",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 10,
+      "sort": 10,
+      "note": "From the home-gym setup videos. It isn't part of the gym bag, so it stays in the catalog until you assign a slot."
+    },
+    {
+      "id": "portzon-neoprene-dumbbells-2-lb",
+      "product_name": "Portzon Neoprene Dumbbells (2 lb)",
+      "brand": "Portzon",
+      "category": "Conditioning & fitness",
+      "store": "Amazon",
+      "url": "https://amzn.to/3MnZ19r",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 10,
+      "sort": 10,
+      "note": "From the home-gym setup videos. It isn't part of the gym bag, so it stays in the catalog until you assign a slot."
+    },
+    {
+      "id": "prosourcefit-multi-use-pull-up-bar",
+      "product_name": "ProsourceFit Multi-Use Pull-Up Bar",
+      "brand": "ProSource",
+      "category": "Conditioning & fitness",
+      "store": "Amazon",
+      "url": "https://amzn.to/35ThxFI",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 10,
+      "sort": 10,
+      "note": "From the home-gym setup videos. It isn't part of the gym bag, so it stays in the catalog until you assign a slot."
+    },
+    {
+      "id": "renranring-weighted-jump-rope-heavy-rope",
+      "product_name": "RENRANRING Weighted Jump Rope (heavy rope)",
+      "brand": "RENRANRING",
+      "category": "Conditioning & fitness",
+      "store": "Amazon",
+      "url": "https://amzn.to/3pCooKP",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 10,
+      "sort": 10,
+      "note": "From the home-gym setup videos. It isn't part of the gym bag, so it stays in the catalog until you assign a slot."
+    },
+    {
+      "id": "renoj-resistance-bands-set-5-levels",
+      "product_name": "Renoj Resistance Bands Set, 5 levels",
+      "brand": "Renoj",
+      "category": "Conditioning & fitness",
+      "store": "Amazon",
+      "url": "https://amzn.to/3sLM4hP",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 10,
+      "sort": 10,
+      "note": "From the home-gym setup videos. It isn't part of the gym bag, so it stays in the catalog until you assign a slot."
+    },
+    {
+      "id": "starfit-lightweight-jump-rope",
+      "product_name": "Starfit Lightweight Jump Rope",
+      "brand": "Starfit",
+      "category": "Conditioning & fitness",
+      "store": "Amazon",
+      "url": "https://amzn.to/35TaeOu",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 10,
+      "sort": 10,
+      "note": "From the home-gym setup videos. It isn't part of the gym bag, so it stays in the catalog until you assign a slot."
+    },
+    {
+      "id": "yes4all-sand-filled-slam-ball",
+      "product_name": "Yes4All Sand-Filled Slam Ball",
+      "brand": "Yes4All",
+      "category": "Conditioning & fitness",
+      "store": "Amazon",
+      "url": "https://amzn.to/3pHjkor",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 10,
+      "sort": 10,
+      "note": "From the home-gym setup videos. It isn't part of the gym bag, so it stays in the catalog until you assign a slot."
+    },
+    {
+      "id": "adidas-men-s-kaptir-2-0-running-shoe",
+      "product_name": "adidas Men's Kaptir 2.0 Running Shoe",
+      "brand": "adidas",
+      "category": "Conditioning & fitness",
+      "store": "Amazon",
+      "url": "https://amzn.to/3MuBaVB",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 10,
+      "sort": 10,
+      "note": "From the home-gym setup videos. It isn't part of the gym bag, so it stays in the catalog until you assign a slot."
+    },
+    {
+      "id": "biofreeze-pain-relief-roll-on-2-5-fl-oz",
+      "product_name": "Biofreeze Pain Relief Roll-On 2.5 fl oz",
+      "brand": "Biofreeze",
+      "category": "Recovery",
+      "store": "Amazon",
+      "url": "https://amzn.to/4BsrZOW",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "recovery",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "budget",
+      "priority": 55,
+      "sort": 10,
+      "note": "Menthol cooling you can put on and walk away from, without sitting there holding an ice pack. It doesn't chill deep muscle the way ice does.",
+      "sourceArticles": [
+        {
+          "postId": 1481,
+          "title": "Combat Sports Recovery Guide",
+          "url": "https://combatcultureusa.com/combat-sports-recovery-guide/"
+        }
+      ]
+    },
+    {
+      "id": "body-back-buddy-classic-back-neck-massager",
+      "product_name": "Body Back Buddy Classic Back & Neck Massager",
+      "brand": "Body Back",
+      "category": "Recovery",
+      "store": "Amazon",
+      "url": "https://amzn.to/4ytYY2B",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "recovery",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "regular",
+        "competing"
+      ],
+      "priceTier": "premium",
+      "priority": 113,
+      "sort": 10,
+      "note": "A curved tool for the spots you can't reach, mostly around the shoulder blades, after punching, holding pads, or clinching.",
+      "sourceArticles": [
+        {
+          "postId": 1481,
+          "title": "Combat Sports Recovery Guide",
+          "url": "https://combatcultureusa.com/combat-sports-recovery-guide/"
+        }
+      ]
+    },
+    {
+      "id": "champion-sports-lacrosse-balls",
+      "product_name": "Champion Sports Lacrosse Balls",
+      "brand": "Champion Sports",
+      "category": "Recovery",
+      "store": "Amazon",
+      "url": "https://amzn.to/4i6LvaO",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "recovery",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "budget",
+      "priority": 100,
+      "sort": 10,
+      "note": "One of the cheapest tools in the recovery guide. Pin it against a wall for the upper back and shoulder blades, or roll it under a foot. Stay off bones and joints.",
+      "sourceArticles": [
+        {
+          "postId": 1481,
+          "title": "Combat Sports Recovery Guide",
+          "url": "https://combatcultureusa.com/combat-sports-recovery-guide/"
+        }
+      ]
+    },
+    {
+      "id": "etekcity-cordless-neck-massager-cadeo",
+      "product_name": "Etekcity Cordless Neck Massager (Cadeo)",
+      "brand": "Etekcity",
+      "category": "Recovery",
+      "store": "Amazon",
+      "url": "https://amzn.to/4jsI28K",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "recovery",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "competing"
+      ],
+      "priceTier": "premium",
+      "priority": 115,
+      "sort": 10,
+      "note": "Kneading for the neck and shoulders when you don't want to dig in by hand. Temporary relief. Go easy on pressure, especially around the front and sides of the neck.",
+      "sourceArticles": [
+        {
+          "postId": 1481,
+          "title": "Combat Sports Recovery Guide",
+          "url": "https://combatcultureusa.com/combat-sports-recovery-guide/"
+        }
+      ]
+    },
+    {
+      "id": "idson-muscle-roller-massage-stick",
+      "product_name": "IDSON Muscle Roller Massage Stick",
+      "brand": "IDSON",
+      "category": "Recovery",
+      "store": "Amazon",
+      "url": "https://amzn.to/3UyqqhB",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "recovery",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 102,
+      "sort": 10,
+      "note": "A handheld roller, mostly for calves, and it also works on quads and hamstrings. You can use it without getting on the floor.",
+      "sourceArticles": [
+        {
+          "postId": 1481,
+          "title": "Combat Sports Recovery Guide",
+          "url": "https://combatcultureusa.com/combat-sports-recovery-guide/"
+        }
+      ]
+    },
+    {
+      "id": "namman-muay-original-thai-boxing-oil-liniment-120ml-pack-of-3",
+      "product_name": "Namman Muay Original Thai Boxing Oil Liniment 120ml, pack of 3",
+      "brand": "Namman Muay",
+      "category": "Recovery",
+      "store": "Amazon",
+      "url": "https://amzn.to/4yV9OzF",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "recovery",
+      "sportTags": [
+        "muay-thai",
+        "mma"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "budget",
+      "priority": 80,
+      "sort": 10,
+      "note": "A Muay Thai staple, especially on the legs before training. The warm feeling is not a warm-up. You still have to actually warm up.",
+      "sourceArticles": [
+        {
+          "postId": 1481,
+          "title": "Combat Sports Recovery Guide",
+          "url": "https://combatcultureusa.com/combat-sports-recovery-guide/"
+        }
+      ]
+    },
+    {
+      "id": "renpho-active-percussion-massage-gun",
+      "product_name": "RENPHO Active Percussion Massage Gun",
+      "brand": "RENPHO",
+      "category": "Recovery",
+      "store": "Amazon",
+      "url": "https://amzn.to/4ywjnDX",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "recovery",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "regular",
+        "competing"
+      ],
+      "priceTier": "premium",
+      "priority": 120,
+      "sort": 10,
+      "note": "Percussion for bigger muscles, especially the legs. Convenient. The recovery guide doesn't call it essential, and it isn't faster healing.",
+      "sourceArticles": [
+        {
+          "postId": 1481,
+          "title": "Combat Sports Recovery Guide",
+          "url": "https://combatcultureusa.com/combat-sports-recovery-guide/"
+        }
+      ]
+    },
+    {
+      "id": "rolflex-arm-leg-massager-roller-tennis-elbow",
+      "product_name": "Rolflex Arm & Leg Massager Roller (tennis elbow)",
+      "brand": "Rolflex",
+      "category": "Recovery",
+      "store": "Amazon",
+      "url": "https://amzn.to/4ics1Si",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "recovery",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "regular",
+        "competing"
+      ],
+      "priceTier": "premium",
+      "priority": 114,
+      "sort": 10,
+      "note": "Rolling pressure for forearms, arms, and legs. Useful when holding pads leaves your forearms tight. It doesn't fix the cause of elbow pain.",
+      "sourceArticles": [
+        {
+          "postId": 1481,
+          "title": "Combat Sports Recovery Guide",
+          "url": "https://combatcultureusa.com/combat-sports-recovery-guide/"
+        }
+      ]
+    },
+    {
+      "id": "salonpas-pain-relieving-patches-60-count",
+      "product_name": "Salonpas Pain Relieving Patches, 60 count",
+      "brand": "Salonpas",
+      "category": "Recovery",
+      "store": "Amazon",
+      "url": "https://amzn.to/4hQSDJx",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "recovery",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "competing"
+      ],
+      "priceTier": "budget",
+      "priority": 60,
+      "sort": 10,
+      "note": "A patch you stick on and leave, which is easier than reapplying a balm. Check the label, and don't stack it with other products that share the same ingredients.",
+      "sourceArticles": [
+        {
+          "postId": 1481,
+          "title": "Combat Sports Recovery Guide",
+          "url": "https://combatcultureusa.com/combat-sports-recovery-guide/"
+        }
+      ]
+    },
+    {
+      "id": "tiger-balm-ultra-strength-pain-relieving-ointment-10g",
+      "product_name": "Tiger Balm Ultra Strength Pain Relieving Ointment 10g",
+      "brand": "Tiger Balm",
+      "category": "Recovery",
+      "store": "Amazon",
+      "url": "https://amzn.to/4yQtrst",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "recovery",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "budget",
+      "priority": 75,
+      "sort": 10,
+      "note": "A simple balm for when you're sore or stiff. It can take the edge off. It doesn't fix an injury.",
+      "sourceArticles": [
+        {
+          "postId": 1481,
+          "title": "Combat Sports Recovery Guide",
+          "url": "https://combatcultureusa.com/combat-sports-recovery-guide/"
+        }
+      ]
+    },
+    {
+      "id": "trekproof-reusable-ice-packs-hot-cold-3-piece-set",
+      "product_name": "TrekProof Reusable Ice Packs (Hot & Cold), 3-piece set",
+      "brand": "TrekProof",
+      "category": "Recovery",
+      "store": "Amazon",
+      "url": "https://amzn.to/4ypojdK",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "recovery",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 110,
+      "sort": 10,
+      "note": "Reusable gel packs you can heat or cool, plus a sleeve so they stay put. Ice for short-term pain and swelling, heat when something is stiff. Don't put extreme heat or cold straight on your skin.",
+      "sourceArticles": [
+        {
+          "postId": 1481,
+          "title": "Combat Sports Recovery Guide",
+          "url": "https://combatcultureusa.com/combat-sports-recovery-guide/"
+        }
+      ]
+    },
+    {
+      "id": "triggerpoint-grid-1-0-foam-roller-13",
+      "product_name": "TriggerPoint GRID 1.0 Foam Roller 13\"",
+      "brand": "TriggerPoint",
+      "category": "Recovery",
+      "store": "Amazon",
+      "url": "https://amzn.to/4BezA3p",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "recovery",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 105,
+      "sort": 10,
+      "note": "The usual gym roller. The recovery guide uses it on the upper back after long hours at a desk. It's inexpensive and takes almost no setup.",
+      "sourceArticles": [
+        {
+          "postId": 1481,
+          "title": "Combat Sports Recovery Guide",
+          "url": "https://combatcultureusa.com/combat-sports-recovery-guide/"
+        }
+      ]
+    },
+    {
+      "id": "marsheepy-activated-bamboo-charcoal-deodorizer-bags-8-pack",
+      "product_name": "Marsheepy Activated Bamboo Charcoal Deodorizer Bags, 8 pack",
+      "brand": "Marsheepy",
+      "category": "Gear care",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B07FMPLQVS/ref=sspa_dk_detail_5",
+      "needs_tag": true,
+      "buttonLabel": "View on Amazon",
+      "slot": "care",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "regular"
+      ],
+      "priceTier": "budget",
+      "priority": 50,
+      "sort": 10,
+      "note": "Charcoal bags from the gym bag video, for shoes and gloves. This listing has no Amazon tag yet."
+    },
+    {
+      "id": "meister-glove-deodorizers-fresh-linen",
+      "product_name": "Meister Glove Deodorizers (Fresh Linen)",
+      "brand": "Meister",
+      "category": "Gear care",
+      "store": "Amazon",
+      "url": "https://link.amazon/B0gCz884O",
+      "needs_tag": true,
+      "buttonLabel": "View on Amazon",
+      "slot": "care",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new"
+      ],
+      "priceTier": "budget",
+      "priority": 62,
+      "sort": 10,
+      "note": "Another glove deodorizer from the gear-care video. This listing has no Amazon tag yet."
+    },
+    {
+      "id": "the-glove-purifier-glove-dryer-thermal-o3",
+      "product_name": "The Glove Purifier glove dryer (thermal + O3)",
+      "brand": "The Glove Purifier",
+      "category": "Gear care",
+      "store": "Glove Purifier",
+      "url": "https://glovepurifier.com?ref=combatculture",
+      "needs_tag": false,
+      "discount_code": "COMBATCULTURE",
+      "buttonLabel": "View at Glove Purifier",
+      "slot": "care",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 72,
+      "sort": 10,
+      "note": "A dryer that moves air through the gloves between sessions. Worth it if they stay damp after class."
+    },
+    {
+      "id": "clear-gear-disinfectant-deodorizer-for-sports-equipment-32-oz",
+      "product_name": "Clear Gear Disinfectant & Deodorizer for Sports Equipment, 32 oz",
+      "brand": "Clear Gear",
+      "category": "Gear care",
+      "store": "Amazon",
+      "url": "https://link.amazon/B0cmjyRs2",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "care",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 75,
+      "sort": 10,
+      "note": "When a wipe-down isn't enough, use a cleaner made for athletic equipment. Harsh chemicals that aren't meant for leather or synthetic gloves shorten their life.",
+      "sourceArticles": [
+        {
+          "postId": 1233,
+          "title": "How to Clean Muay Thai Gear",
+          "url": "https://combatcultureusa.com/how-to-clean-muay-thai-gear/"
+        }
+      ]
+    },
+    {
+      "id": "meister-mma-portable-hand-wrap-roller",
+      "product_name": "Meister MMA Portable Hand Wrap Roller",
+      "brand": "Meister",
+      "category": "Gear care",
+      "store": "Amazon",
+      "url": "https://link.amazon/B09grTl9Z",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "care",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "regular",
+        "competing"
+      ],
+      "priceTier": "budget",
+      "priority": 55,
+      "sort": 10,
+      "note": "Not essential. If you train often, a roller makes rolling your wraps less of a chore before the next session.",
+      "sourceArticles": [
+        {
+          "postId": 1233,
+          "title": "How to Clean Muay Thai Gear",
+          "url": "https://combatcultureusa.com/how-to-clean-muay-thai-gear/"
+        }
+      ]
+    },
+    {
+      "id": "meister-glove-shoe-deodorizers-cedar",
+      "product_name": "Meister Glove & Shoe Deodorizers (Cedar)",
+      "brand": "Meister",
+      "category": "Gear care",
+      "store": "Amazon",
+      "url": "https://amzn.to/3TRri0s",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "care",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "budget",
+      "priority": 100,
+      "sort": 10,
+      "note": "They sit inside the gloves and pull moisture out so odor doesn't take over. Leave the gloves open to dry. Don't zip them up wet.",
+      "sourceArticles": [
+        {
+          "postId": 1233,
+          "title": "How to Clean Muay Thai Gear",
+          "url": "https://combatcultureusa.com/how-to-clean-muay-thai-gear/"
+        }
+      ]
+    },
+    {
+      "id": "muchfun-honeycomb-mesh-laundry-bags-3-pcs",
+      "product_name": "Muchfun Honeycomb Mesh Laundry Bags, 3 pcs",
+      "brand": "Muchfun",
+      "category": "Gear care",
+      "store": "Amazon",
+      "url": "https://amzn.to/4hzCV4e",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "care",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "budget",
+      "priority": 48,
+      "sort": 10,
+      "note": "Hand wraps love to knot themselves around everything else in the wash. A mesh bag keeps them together.",
+      "sourceArticles": [
+        {
+          "postId": 1233,
+          "title": "How to Clean Muay Thai Gear",
+          "url": "https://combatcultureusa.com/how-to-clean-muay-thai-gear/"
+        }
+      ]
+    },
+    {
+      "id": "datsusara-hemp-gear-bags-store-link-site-features-the-66l-battle",
+      "product_name": "Datsusara hemp gear / bags (store link; site features the 66L Battlepack)",
+      "brand": "Datsusara",
+      "category": "Gym bags",
+      "store": "Datsusara (dsgear.com)",
+      "url": "https://www.dsgear.com/COMBATCULTUREUSA",
+      "needs_tag": false,
+      "discount_code": "COMBATCULTUREUSA",
+      "buttonLabel": "View at Datsusara",
+      "slot": "gym-bag",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "premium",
+      "priority": 70,
+      "sort": 60,
+      "note": "The hemp gym bag from the gym bag guide. The link applies the partner discount.",
+      "bagSize": "large"
+    },
+    {
+      "id": "fairtex-bag9-retro-style-barrel-gym-bag",
+      "product_name": "Fairtex BAG9 Retro Style Barrel Gym Bag",
+      "brand": "Fairtex",
+      "category": "Gym bags",
+      "store": "Fairtex Store (US)",
+      "url": "https://fairtexstore.com/products/fairtex-bag9-retro-style-barrel-bag-thai-boxing-heavy-gym-bag-muay-thai-mma?sca_ref=12268103.XnuJLUtQC8",
+      "needs_tag": false,
+      "buttonLabel": "View at Fairtex",
+      "slot": "gym-bag",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 64,
+      "sort": 60,
+      "note": "A barrel bag from the gym bag guide. Leave it open so wet gloves and shin guards can dry.",
+      "group": "fairtex-bag9",
+      "bagSize": "barrel"
+    },
+    {
+      "id": "poshei-men-s-headband-sweatband-4-pack",
+      "product_name": "poshei Men's Headband / Sweatband, 4 pack",
+      "brand": "poshei",
+      "category": "Apparel",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/poshei-Headband-Sweatband-Crossfit-Basketball/dp/B07H25M7WF",
+      "needs_tag": true,
+      "buttonLabel": "View on Amazon",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "budget",
+      "priority": 10,
+      "sort": 10,
+      "note": "From the gym bag video. Not a core slot, so it stays in the catalog."
+    },
+    {
+      "id": "rainbow-single-layer-classic-leather-sandals-flip-flops",
+      "product_name": "Rainbow Single Layer Classic Leather Sandals (flip flops)",
+      "brand": "Rainbow Sandals",
+      "category": "Footwear & sandals",
+      "store": "Rainbow Sandals",
+      "url": "https://www.rainbowsandals.com/product/301ALTS0_1",
+      "needs_tag": false,
+      "buttonLabel": "View at Rainbow",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 10,
+      "sort": 10,
+      "note": "The flip-flops from the gym bag video. Not a core slot, so they stay in the catalog."
+    },
+    {
+      "id": "hydro-flask-24-oz-standard-mouth-bottle",
+      "product_name": "Hydro Flask 24 oz Standard Mouth bottle",
+      "brand": "Hydro Flask",
+      "category": "Accessories & misc",
+      "store": "Hydro Flask",
+      "url": "https://www.hydroflask.com/24-oz-standard-mouth",
+      "needs_tag": false,
+      "buttonLabel": "View at Hydro Flask",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 10,
+      "sort": 10,
+      "note": "From a Combat Culture gear video. Not a core bag slot, so it stays in the catalog."
+    },
+    {
+      "id": "joby-griptight-one-gp-gorillapod-phone-tripod",
+      "product_name": "JOBY GripTight ONE GP GorillaPod Phone Tripod",
+      "brand": "JOBY",
+      "category": "Accessories & misc",
+      "store": "Amazon",
+      "url": "https://amzn.to/3hIL8o3",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 10,
+      "sort": 10,
+      "note": "From a Combat Culture gear video. Not a core bag slot, so it stays in the catalog."
+    },
+    {
+      "id": "fairtex-sp5-lightweight-synthetic-full-coverage",
+      "product_name": "Fairtex SP5 Lightweight synthetic full-coverage",
+      "brand": "Fairtex",
+      "category": "Shin guards",
+      "store": "Amazon",
+      "url": "https://link.amazon/B0dWzNWDP",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "shin-guards",
+      "sportTags": [
+        "muay-thai",
+        "mma"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 40,
+      "sort": 30,
+      "note": "Full-coverage shin guards.",
+      "fit": "full"
+    },
+    {
+      "id": "fairtex-lightweight-featherweight-high-density-articulated",
+      "product_name": "Fairtex Lightweight Featherweight high-density Articulated",
+      "brand": "Fairtex",
+      "category": "Shin guards",
+      "store": "Amazon",
+      "url": "https://link.amazon/B0iU6ec6v",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "shin-guards",
+      "sportTags": [
+        "muay-thai",
+        "mma"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "budget",
+      "priority": 30,
+      "sort": 30,
+      "note": "Smaller shin guards. They pack down for a walk or a bike.",
+      "fit": "small"
+    },
+    {
+      "id": "elite-sports-jiujitsu-preshrunk-special",
+      "product_name": "Elite Sports Jiujitsu Preshrunk Special",
+      "brand": "Elite Sports",
+      "category": "Gi",
+      "store": "Amazon",
+      "url": "https://link.amazon/B0dUMg5sm",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "gi",
+      "sportTags": [
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "budget",
+      "priority": 40,
+      "sort": 12,
+      "note": "A budget BJJ gi."
+    },
+    {
+      "id": "fuji-all-around-brazilian-uniform",
+      "product_name": "FUJI All-Around Brazilian Uniform",
+      "brand": "FUJI",
+      "category": "Gi",
+      "store": "Amazon",
+      "url": "https://link.amazon/B0emHzeBe",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "gi",
+      "sportTags": [
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 50,
+      "sort": 12,
+      "note": "A higher-quality BJJ gi."
+    },
+    {
+      "id": "fairtex-bag9-barrel-bag",
+      "product_name": "Fairtex BAG9 Barrel Bag",
+      "brand": "Fairtex",
+      "category": "Gym bags",
+      "store": "Amazon",
+      "url": "https://link.amazon/B0eP7Dqhj",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "gym-bag",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 66,
+      "sort": 60,
+      "note": "A barrel gym bag.",
+      "group": "fairtex-bag9",
+      "bagSize": "barrel"
+    },
+    {
+      "id": "under-armour-undeniable-metallic",
+      "product_name": "Under Armour Undeniable Metallic",
+      "brand": "Under Armour",
+      "category": "Gym bags",
+      "store": "Amazon",
+      "url": "https://link.amazon/B0dKIlvKY",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "gym-bag",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "budget",
+      "priority": 40,
+      "sort": 60,
+      "note": "A budget duffel, for a medium kit.",
+      "bagSize": "medium"
+    },
+    {
+      "id": "nike-brasilia-drawstring",
+      "product_name": "Nike Brasilia Drawstring",
+      "brand": "Nike",
+      "category": "Gym bags",
+      "store": "Amazon",
+      "url": "https://link.amazon/B0fg1iuUN",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "gym-bag",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "budget",
+      "priority": 20,
+      "sort": 60,
+      "note": "A drawstring bag for a light kit.",
+      "bagSize": "small"
+    },
+    {
+      "id": "adidas-groundbreaker-hybrid-travel-backpack-duffel-bag-49l",
+      "product_name": "adidas Groundbreaker Hybrid Travel Backpack Duffel Bag 49L",
+      "brand": "adidas",
+      "category": "Gym bags",
+      "store": "Amazon",
+      "url": "https://link.amazon/B03Uap1QE",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "gym-bag",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 55,
+      "sort": 60,
+      "note": "A 49 L hybrid duffel backpack. It works for walking, transit, and biking.",
+      "bagSize": "commute"
+    },
+    {
+      "id": "rdx-mma-shorts-training-kickboxing",
+      "product_name": "RDX MMA Shorts Training Kickboxing",
+      "brand": "RDX",
+      "category": "Shorts",
+      "store": "Amazon",
+      "url": "https://link.amazon/B0hQ9lzYh",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "shorts",
+      "sportTags": [
+        "mma"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "budget",
+      "priority": 30,
+      "sort": 22,
+      "note": "MMA shorts."
+    },
+    {
+      "id": "fairtex-boxing-shorts-racer-black",
+      "product_name": "Fairtex Boxing Shorts Racer Black",
+      "brand": "Fairtex",
+      "category": "Shorts",
+      "store": "Amazon",
+      "url": "https://link.amazon/B090IXRBA",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "shorts",
+      "sportTags": [
+        "muay-thai"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 40,
+      "sort": 22,
+      "note": "Muay Thai shorts."
+    },
+    {
+      "id": "venum-muay-thai-shorts-classic",
+      "product_name": "Venum Muay Thai Shorts Classic",
+      "brand": "Venum",
+      "category": "Shorts",
+      "store": "Amazon",
+      "url": "https://link.amazon/B04cex5Ns",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "shorts",
+      "sportTags": [
+        "muay-thai"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "budget",
+      "priority": 30,
+      "sort": 22,
+      "note": "Budget Muay Thai shorts."
+    },
+    {
+      "id": "ringside-boxing-abdominal-groin-protector",
+      "product_name": "Ringside Boxing Abdominal Groin Protector",
+      "brand": "Ringside",
+      "category": "Groin protector",
+      "store": "Amazon",
+      "url": "https://link.amazon/B05SyIZj6",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "groin",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 40,
+      "sort": 36,
+      "note": "A bigger groin protector. It takes more room in the bag.",
+      "fit": "full"
+    },
+    {
+      "id": "venum-challenger-groinguard-and-support",
+      "product_name": "Venum Challenger Groinguard and Support",
+      "brand": "Venum",
+      "category": "Groin protector",
+      "store": "Amazon",
+      "url": "https://link.amazon/B08hapQxj",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "groin",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "budget",
+      "priority": 30,
+      "sort": 36,
+      "note": "A smaller groin protector. It packs easier and is more of a pain to put on.",
+      "priceNote": "$34",
+      "fit": "small"
+    },
+    {
+      "id": "venum-challenger-2-0-headgear",
+      "product_name": "Venum Challenger 2.0 Headgear",
+      "brand": "Venum",
+      "category": "Headgear",
+      "store": "Amazon",
+      "url": "https://link.amazon/B0iAMMbmg",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "headgear",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 30,
+      "sort": 50,
+      "note": "Headgear for sparring.",
+      "priceNote": "$64"
+    },
+    {
+      "id": "hayabusa-t3-adjustable-boxing-headgear",
+      "product_name": "Hayabusa T3 Adjustable Boxing Headgear",
+      "brand": "Hayabusa",
+      "category": "Headgear",
+      "store": "Amazon",
+      "url": "https://link.amazon/A05XGXjjU",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "headgear",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "premium",
+      "priority": 50,
+      "sort": 50,
+      "note": "The more expensive headgear."
+    },
+    {
+      "id": "venum-kontact-lycra",
+      "product_name": "Venum Kontact Lycra",
+      "brand": "Venum",
+      "category": "Knee pads",
+      "store": "Amazon",
+      "url": "https://link.amazon/B04Oa9o7I",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "knee-pads",
+      "sportTags": [
+        "muay-thai"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "budget",
+      "priority": 20,
+      "sort": 32,
+      "note": "Muay Thai knee pads."
+    },
+    {
+      "id": "rdx-elbow-pads-for-muay-thai-mma-kickboxing-sparring-elbow-guard",
+      "product_name": "RDX Elbow Pads For Muay Thai MMA Kickboxing Sparring Elbow Guard",
+      "brand": "RDX",
+      "category": "Elbow pads",
+      "store": "Amazon",
+      "url": "https://www.amazon.com/dp/B0C81SC2PS",
+      "needs_tag": true,
+      "buttonLabel": "View on Amazon",
+      "slot": "elbow-pads",
+      "sportTags": [
+        "muay-thai"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "budget",
+      "priority": 20,
+      "sort": 34,
+      "note": "Elbow pads. This listing is not an affiliate link.",
+      "priceNote": "$20"
+    },
+    {
+      "id": "ringside-mexican-style-boxing-hand-wraps-180",
+      "product_name": "Ringside Mexican Style Boxing Hand Wraps 180\"",
+      "brand": "Ringside",
+      "category": "Hand wraps",
+      "store": "Amazon",
+      "url": "https://link.amazon/B03DHNKuy",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "hand-wraps",
+      "sportTags": [
+        "muay-thai",
+        "boxing"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "budget",
+      "priority": 60,
+      "sort": 24,
+      "note": "180-inch Mexican-style hand wraps."
+    },
+    {
+      "id": "fairtex-forearm-protection-shoulder",
+      "product_name": "Fairtex forearm Protection shoulder",
+      "brand": "Fairtex",
+      "category": "Thai pads",
+      "store": "Amazon",
+      "url": "https://link.amazon/B04WbEfwE",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "thai-pads",
+      "sportTags": [
+        "muay-thai"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "premium",
+      "priority": 20,
+      "sort": 70,
+      "note": "Thai pads. An extra for a loaded bag or for someone who competes."
+    },
+    {
+      "id": "rdx-boxing-gloves-pro-training-sparring-maya-hide-leather",
+      "product_name": "RDX Boxing Gloves, Pro Training Sparring, Maya Hide Leather",
+      "brand": "RDX",
+      "category": "Boxing gloves",
+      "store": "Amazon",
+      "url": "https://link.amazon/B02Rmqxih",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "gloves",
+      "sportTags": [
+        "muay-thai",
+        "boxing"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "budget",
+      "priority": 96,
+      "sort": 10,
+      "note": "Cheap RDX gloves for beginners. The Lean glove pick.",
+      "bestFor": "Trying the sport"
+    },
+    {
+      "id": "rival-boxing-rb50-intelli-shock-compact-bag-gloves",
+      "product_name": "RIVAL Boxing RB50 Intelli-Shock Compact Bag Gloves",
+      "brand": "Rival",
+      "category": "Boxing gloves",
+      "store": "Amazon",
+      "url": "https://link.amazon/B0f9iOm4J",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "gloves",
+      "sportTags": [
+        "muay-thai",
+        "boxing"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 71,
+      "sort": 10,
+      "note": "Bag gloves with a hook-and-loop closure.",
+      "bestFor": "Bag and pad work"
+    },
+    {
+      "id": "fairtex-bgv9-mexican-muay-thai-boxing-gloves-black-16-oz",
+      "product_name": "Fairtex BGV9 Mexican Muay Thai Boxing Gloves, Black 16 oz",
+      "brand": "Fairtex",
+      "category": "Boxing gloves",
+      "store": "Amazon",
+      "url": "https://link.amazon/B04ao4VQz",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "gloves",
+      "sportTags": [
+        "boxing"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "premium",
+      "priority": 112,
+      "sort": 10,
+      "note": "Mexican-style gloves. A pricey Loaded pick for boxing."
+    },
+    {
+      "id": "fairtex-mma-sparring-gloves",
+      "product_name": "Fairtex MMA sparring gloves",
+      "brand": "Fairtex",
+      "category": "MMA gloves",
+      "store": "Amazon",
+      "url": "https://link.amazon/B0dBTe1HT",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "mma-gloves",
+      "sportTags": [
+        "mma"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "mid",
+      "priority": 60,
+      "sort": 10,
+      "note": "Fairtex sparring gloves for MMA. The listing did not include a model number or a price.",
+      "bestFor": "MMA sparring"
+    },
+    {
+      "id": "elite-sports-full-long-sleeve-compression-rash-guard",
+      "product_name": "Elite Sports Full Long Sleeve Compression Rash Guard",
+      "brand": "Elite Sports",
+      "category": "Rash guard",
+      "store": "Amazon",
+      "url": "https://link.amazon/B00DWQLiE",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "rashguard",
+      "sportTags": [
+        "bjj",
+        "mma"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "budget",
+      "priority": 40,
+      "sort": 16,
+      "note": "A long-sleeve rash guard for BJJ and MMA."
+    },
+    {
+      "id": "s-t-inc-microfiber-gym-towels-6-pack-16-x-27-honeycomb-black",
+      "product_name": "S&T INC. Microfiber Gym Towels, 6 Pack, 16\" x 27\", Honeycomb Black",
+      "brand": "S&T INC.",
+      "category": "Gym towel",
+      "store": "Amazon",
+      "url": "https://link.amazon/B0fo2ZYEY",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "towel",
+      "sportTags": [
+        "muay-thai",
+        "boxing",
+        "mma",
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "budget",
+      "priority": 10,
+      "sort": 62,
+      "note": "Quick-dry gym towels."
+    },
+    {
+      "id": "elite-sports-jiu-jitsu-belt",
+      "product_name": "Elite Sports Jiu-Jitsu Belt",
+      "brand": "Elite Sports",
+      "category": "BJJ belt",
+      "store": "Amazon",
+      "url": "https://link.amazon/B0fgf6k1i",
+      "needs_tag": false,
+      "buttonLabel": "View on Amazon",
+      "slot": "belt",
+      "sportTags": [
+        "bjj"
+      ],
+      "levelTags": [
+        "new",
+        "regular",
+        "competing"
+      ],
+      "priceTier": "budget",
+      "priority": 10,
+      "sort": 18,
+      "note": "Buy white. Cheap is fine. If you're promoted, your coach usually gifts you one."
+    }
+  ]
+}
