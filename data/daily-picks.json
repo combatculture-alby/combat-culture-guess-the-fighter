@@ -644,5 +644,22 @@
     "Expert (All Sports)::Easy": "MMA::Mirko Cro Cop",
     "Expert (All Sports)::Medium": "Muay Thai::Dany Bill",
     "Expert (All Sports)::Hard": "Muay Thai::Chamuekpet Hapalang"
+  },
+  "2026-12-12": {
+    "Muay Thai::Easy": "Muay Thai::Dieselnoi Chor Thanasukarn",
+    "Muay Thai::Medium": "Muay Thai::Dany Bill",
+    "Muay Thai::Hard": "Muay Thai::Chatchai Paiseetong",
+    "Boxing::Easy": "Boxing::Roy Jones Jr.",
+    "Boxing::Medium": "Boxing::Terence Crawford",
+    "Boxing::Hard": "Boxing::Vitali Klitschko",
+    "Kickboxing::Easy": "Kickboxing::Tenshin Nasukawa",
+    "Kickboxing::Medium": "Kickboxing::Jerome Le Banner",
+    "Kickboxing::Hard": "Kickboxing::Yuta Kubo",
+    "MMA::Easy": "MMA::Georges St-Pierre",
+    "MMA::Medium": "MMA::Zhang Weili",
+    "MMA::Hard": "MMA::Don Frye",
+    "Expert (All Sports)::Easy": "MMA::Francis Ngannou",
+    "Expert (All Sports)::Medium": "Muay Thai::Singdam Kiatmuu9",
+    "Expert (All Sports)::Hard": "Muay Thai::Mathee Jadeepitak"
   }
 }
