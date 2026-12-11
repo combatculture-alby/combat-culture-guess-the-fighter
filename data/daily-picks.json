@@ -661,5 +661,22 @@
     "Expert (All Sports)::Easy": "MMA::Francis Ngannou",
     "Expert (All Sports)::Medium": "Muay Thai::Singdam Kiatmuu9",
     "Expert (All Sports)::Hard": "Muay Thai::Mathee Jadeepitak"
+  },
+  "2026-12-13": {
+    "Muay Thai::Easy": "Muay Thai::John Wayne Parr",
+    "Muay Thai::Medium": "Muay Thai::Sam-A Gaiyanghadao",
+    "Muay Thai::Hard": "Muay Thai::Panomtuanlek Hapalang",
+    "Boxing::Easy": "Boxing::Evander Holyfield",
+    "Boxing::Medium": "Boxing::Shakur Stevenson",
+    "Boxing::Hard": "Boxing::Tommy Morrison",
+    "Kickboxing::Easy": "Kickboxing::Remy Bonjasky",
+    "Kickboxing::Medium": "Kickboxing::Ray Sefo",
+    "Kickboxing::Hard": "Kickboxing::Yoshihiro Sato",
+    "MMA::Easy": "MMA::Alex Pereira",
+    "MMA::Medium": "MMA::Antonio Rodrigo Nogueira",
+    "MMA::Hard": "MMA::Josh Barnett",
+    "Expert (All Sports)::Easy": "Boxing::Sugar Ray Robinson",
+    "Expert (All Sports)::Medium": "Muay Thai::Kaensak Sor Ploenjit",
+    "Expert (All Sports)::Hard": "MMA::Kimo Leopoldo"
   }
 }
