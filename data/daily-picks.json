@@ -678,5 +678,22 @@
     "Expert (All Sports)::Easy": "Boxing::Sugar Ray Robinson",
     "Expert (All Sports)::Medium": "Muay Thai::Kaensak Sor Ploenjit",
     "Expert (All Sports)::Hard": "MMA::Kimo Leopoldo"
+  },
+  "2026-12-14": {
+    "Muay Thai::Easy": "Muay Thai::Lerdsila Chumpairtour",
+    "Muay Thai::Medium": "Muay Thai::Wangchannoi Sor Palangchai",
+    "Muay Thai::Hard": "Muay Thai::Kevin Ross",
+    "Boxing::Easy": "Boxing::Anthony Joshua",
+    "Boxing::Medium": "Boxing::Bernard Hopkins",
+    "Boxing::Hard": "Boxing::Pernell Whitaker",
+    "Kickboxing::Easy": "Kickboxing::Semmy Schilt",
+    "Kickboxing::Medium": "Kickboxing::Chingiz Allazov",
+    "Kickboxing::Hard": "Kickboxing::Don Wilson",
+    "MMA::Easy": "MMA::Max Holloway",
+    "MMA::Medium": "MMA::Alistair Overeem",
+    "MMA::Hard": "MMA::Kimo Leopoldo",
+    "Expert (All Sports)::Easy": "Boxing::Joe Frazier",
+    "Expert (All Sports)::Medium": "Muay Thai::Panpayak Jitmuangnon",
+    "Expert (All Sports)::Hard": "Boxing::Andy Ruiz"
   }
 }
