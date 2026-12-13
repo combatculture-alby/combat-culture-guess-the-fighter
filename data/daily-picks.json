@@ -695,5 +695,22 @@
     "Expert (All Sports)::Easy": "Boxing::Joe Frazier",
     "Expert (All Sports)::Medium": "Muay Thai::Panpayak Jitmuangnon",
     "Expert (All Sports)::Hard": "Boxing::Andy Ruiz"
+  },
+  "2026-12-15": {
+    "Muay Thai::Easy": "Muay Thai::Prajanchai P.K. Saenchaimuaythaigym",
+    "Muay Thai::Medium": "Muay Thai::Michael Savvas",
+    "Muay Thai::Hard": "Muay Thai::Malaipet Sasiprapa",
+    "Boxing::Easy": "Boxing::Roberto Duran",
+    "Boxing::Medium": "Boxing::Dmitry Bivol",
+    "Boxing::Hard": "Boxing::Jack Johnson",
+    "Kickboxing::Easy": "Kickboxing::Takeru Segawa",
+    "Kickboxing::Medium": "Kickboxing::Rob Kaman",
+    "Kickboxing::Hard": "Kickboxing::Sam Greco",
+    "MMA::Easy": "MMA::Daniel Cormier",
+    "MMA::Medium": "MMA::Frankie Edgar",
+    "MMA::Hard": "MMA::Dan Severn",
+    "Expert (All Sports)::Easy": "Boxing::Roberto Duran",
+    "Expert (All Sports)::Medium": "Muay Thai::Sam-A Gaiyanghadao",
+    "Expert (All Sports)::Hard": "MMA::Stephan Bonnar"
   }
 }
