@@ -712,5 +712,22 @@
     "Expert (All Sports)::Easy": "Boxing::Roberto Duran",
     "Expert (All Sports)::Medium": "Muay Thai::Sam-A Gaiyanghadao",
     "Expert (All Sports)::Hard": "MMA::Stephan Bonnar"
+  },
+  "2026-12-16": {
+    "Muay Thai::Easy": "Muay Thai::Ramon Dekkers",
+    "Muay Thai::Medium": "Muay Thai::Damien Alamos",
+    "Muay Thai::Hard": "Muay Thai::Genji Umeno",
+    "Boxing::Easy": "Boxing::Mike Tyson",
+    "Boxing::Medium": "Boxing::Wladimir Klitschko",
+    "Boxing::Hard": "Boxing::Jack Johnson",
+    "Kickboxing::Easy": "Kickboxing::Badr Hari",
+    "Kickboxing::Medium": "Kickboxing::Anissa Meksen",
+    "Kickboxing::Hard": "Kickboxing::Branko Cikatic",
+    "MMA::Easy": "MMA::Mirko Cro Cop",
+    "MMA::Medium": "MMA::Khamzat Chimaev",
+    "MMA::Hard": "MMA::Mark Kerr",
+    "Expert (All Sports)::Easy": "Muay Thai::Nong-O Hama",
+    "Expert (All Sports)::Medium": "Kickboxing::Mark Hunt",
+    "Expert (All Sports)::Hard": "Muay Thai::Wichannoi Porntawee"
   }
 }
