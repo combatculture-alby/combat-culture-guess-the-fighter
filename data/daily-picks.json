@@ -1,21 +1,4 @@
 {
-  "2026-11-05": {
-    "Muay Thai::Easy": "Muay Thai::Jonathan Haggerty",
-    "Muay Thai::Medium": "Muay Thai::Sangmanee Sor Tienpo",
-    "Muay Thai::Hard": "Muay Thai::Kevin Ross",
-    "Boxing::Easy": "Boxing::Anthony Joshua",
-    "Boxing::Medium": "Boxing::Terence Crawford",
-    "Boxing::Hard": "Boxing::Chris Eubank Sr.",
-    "Kickboxing::Easy": "Kickboxing::Andy Hug",
-    "Kickboxing::Medium": "Kickboxing::Mark Hunt",
-    "Kickboxing::Hard": "Kickboxing::Rick Roufus",
-    "MMA::Easy": "MMA::Alex Pereira",
-    "MMA::Medium": "MMA::Stephen Thompson",
-    "MMA::Hard": "MMA::Dan Severn",
-    "Expert (All Sports)::Easy": "Kickboxing::Ernesto Hoost",
-    "Expert (All Sports)::Medium": "Muay Thai::Nadaka Yoshinari",
-    "Expert (All Sports)::Hard": "Boxing::Jack Johnson"
-  },
   "2026-11-06": {
     "Muay Thai::Easy": "Muay Thai::Stamp Fairtex",
     "Muay Thai::Medium": "Muay Thai::Singdam Kiatmuu9",
@@ -729,5 +712,22 @@
     "Expert (All Sports)::Easy": "MMA::Alexander Volkanovski",
     "Expert (All Sports)::Medium": "Boxing::Marvin Hagler",
     "Expert (All Sports)::Hard": "Kickboxing::Albert Kraus"
+  },
+  "2026-12-18": {
+    "Muay Thai::Easy": "Muay Thai::Superbon Singha Mawynn",
+    "Muay Thai::Medium": "Muay Thai::Nabil Anane",
+    "Muay Thai::Hard": "Muay Thai::Chamuekpet Hapalang",
+    "Boxing::Easy": "Boxing::Muhammad Ali",
+    "Boxing::Medium": "Boxing::Joe Louis",
+    "Boxing::Hard": "Boxing::Nigel Benn",
+    "Kickboxing::Easy": "Kickboxing::Superbon Singha Mawynn",
+    "Kickboxing::Medium": "Kickboxing::Nieky Holzken",
+    "Kickboxing::Hard": "Kickboxing::Tiffany van Soest",
+    "MMA::Easy": "MMA::Francis Ngannou",
+    "MMA::Medium": "MMA::Nate Diaz",
+    "MMA::Hard": "MMA::Mark Kerr",
+    "Expert (All Sports)::Easy": "MMA::Islam Makhachev",
+    "Expert (All Sports)::Medium": "Muay Thai::Jongsanan Fairtex",
+    "Expert (All Sports)::Hard": "Boxing::Jack Johnson"
   }
 }
