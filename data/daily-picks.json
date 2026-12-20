@@ -1,21 +1,4 @@
 {
-  "2026-11-09": {
-    "Muay Thai::Easy": "Muay Thai::Nong-O Hama",
-    "Muay Thai::Medium": "Muay Thai::Michael Savvas",
-    "Muay Thai::Hard": "Muay Thai::Phet-tho Sitjaopho",
-    "Boxing::Easy": "Boxing::Roy Jones Jr.",
-    "Boxing::Medium": "Boxing::Adrien Broner",
-    "Boxing::Hard": "Boxing::Andy Ruiz",
-    "Kickboxing::Easy": "Kickboxing::Ernesto Hoost",
-    "Kickboxing::Medium": "Kickboxing::Mark Hunt",
-    "Kickboxing::Hard": "Kickboxing::Yoshihiro Sato",
-    "MMA::Easy": "MMA::Jose Aldo",
-    "MMA::Medium": "MMA::Mark Hunt",
-    "MMA::Hard": "MMA::Gilbert Melendez",
-    "Expert (All Sports)::Easy": "MMA::Tito Ortiz",
-    "Expert (All Sports)::Medium": "Boxing::Sonny Liston",
-    "Expert (All Sports)::Hard": "Muay Thai::Panomtuanlek Hapalang"
-  },
   "2026-11-10": {
     "Muay Thai::Easy": "Muay Thai::Saenchai Sor Kingstar",
     "Muay Thai::Medium": "Muay Thai::Nico Carrillo",
@@ -729,5 +712,22 @@
     "Expert (All Sports)::Easy": "MMA::Fedor Emelianenko",
     "Expert (All Sports)::Medium": "MMA::Cain Velasquez",
     "Expert (All Sports)::Hard": "MMA::Mark Kerr"
+  },
+  "2026-12-22": {
+    "Muay Thai::Easy": "Muay Thai::Saenchai Sor Kingstar",
+    "Muay Thai::Medium": "Muay Thai::Fabio Pinca",
+    "Muay Thai::Hard": "Muay Thai::Veeraphol Sahaprom",
+    "Boxing::Easy": "Boxing::Floyd Mayweather",
+    "Boxing::Medium": "Boxing::Sonny Liston",
+    "Boxing::Hard": "Boxing::Chris Eubank Sr.",
+    "Kickboxing::Easy": "Kickboxing::Buakaw Banchamek",
+    "Kickboxing::Medium": "Kickboxing::Petchpanomrung Kiatmuu9",
+    "Kickboxing::Hard": "Kickboxing::Petchtanong Petchfergus",
+    "MMA::Easy": "MMA::Jon Jones",
+    "MMA::Medium": "MMA::Lyoto Machida",
+    "MMA::Hard": "MMA::Antonio Rogerio Nogueira",
+    "Expert (All Sports)::Easy": "MMA::Jose Aldo",
+    "Expert (All Sports)::Medium": "Muay Thai::Michael Savvas",
+    "Expert (All Sports)::Hard": "Kickboxing::Tiffany van Soest"
   }
 }
