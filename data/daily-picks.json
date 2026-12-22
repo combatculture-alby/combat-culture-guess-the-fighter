@@ -1,21 +1,4 @@
 {
-  "2026-11-11": {
-    "Muay Thai::Easy": "Muay Thai::Dieselnoi Chor Thanasukarn",
-    "Muay Thai::Medium": "Muay Thai::Kaensak Sor Ploenjit",
-    "Muay Thai::Hard": "Muay Thai::Cherry Sor Wanich",
-    "Boxing::Easy": "Boxing::George Foreman",
-    "Boxing::Medium": "Boxing::Shakur Stevenson",
-    "Boxing::Hard": "Boxing::Nigel Benn",
-    "Kickboxing::Easy": "Kickboxing::Mirko Cro Cop",
-    "Kickboxing::Medium": "Kickboxing::Anissa Meksen",
-    "Kickboxing::Hard": "Kickboxing::Maurice Smith",
-    "MMA::Easy": "MMA::Daniel Cormier",
-    "MMA::Medium": "MMA::Nick Diaz",
-    "MMA::Hard": "MMA::Mark Kerr",
-    "Expert (All Sports)::Easy": "Boxing::Oleksandr Usyk",
-    "Expert (All Sports)::Medium": "MMA::Ken Shamrock",
-    "Expert (All Sports)::Hard": "Kickboxing::Maurice Smith"
-  },
   "2026-11-12": {
     "Muay Thai::Easy": "Muay Thai::Prajanchai P.K. Saenchaimuaythaigym",
     "Muay Thai::Medium": "Muay Thai::Apidej Sit-Hirun",
@@ -729,5 +712,22 @@
     "Expert (All Sports)::Easy": "Muay Thai::Yodsanklai Fairtex",
     "Expert (All Sports)::Medium": "Muay Thai::Ferrari Fairtex",
     "Expert (All Sports)::Hard": "Boxing::Chris Eubank Sr."
+  },
+  "2026-12-24": {
+    "Muay Thai::Easy": "Muay Thai::Stamp Fairtex",
+    "Muay Thai::Medium": "Muay Thai::Nico Carrillo",
+    "Muay Thai::Hard": "Muay Thai::Samransak Muangsurin",
+    "Boxing::Easy": "Boxing::Manny Pacquiao",
+    "Boxing::Medium": "Boxing::Deontay Wilder",
+    "Boxing::Hard": "Boxing::Andy Ruiz",
+    "Kickboxing::Easy": "Kickboxing::Peter Aerts",
+    "Kickboxing::Medium": "Kickboxing::Mark Hunt",
+    "Kickboxing::Hard": "Kickboxing::Petchtanong Petchfergus",
+    "MMA::Easy": "MMA::BJ Penn",
+    "MMA::Medium": "MMA::Junior dos Santos",
+    "MMA::Hard": "MMA::Mark Coleman",
+    "Expert (All Sports)::Easy": "Boxing::Sugar Ray Leonard",
+    "Expert (All Sports)::Medium": "Muay Thai::Nico Carrillo",
+    "Expert (All Sports)::Hard": "Boxing::Pernell Whitaker"
   }
 }
