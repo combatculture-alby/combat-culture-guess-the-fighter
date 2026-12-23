@@ -1,21 +1,4 @@
 {
-  "2026-11-12": {
-    "Muay Thai::Easy": "Muay Thai::Prajanchai P.K. Saenchaimuaythaigym",
-    "Muay Thai::Medium": "Muay Thai::Apidej Sit-Hirun",
-    "Muay Thai::Hard": "Muay Thai::Kulabdam Sor.Jor.Piek-U-Thai",
-    "Boxing::Easy": "Boxing::Floyd Mayweather",
-    "Boxing::Medium": "Boxing::Sonny Liston",
-    "Boxing::Hard": "Boxing::Jaron Ennis",
-    "Kickboxing::Easy": "Kickboxing::Tenshin Nasukawa",
-    "Kickboxing::Medium": "Kickboxing::Jerome Le Banner",
-    "Kickboxing::Hard": "Kickboxing::Yuta Kubo",
-    "MMA::Easy": "MMA::BJ Penn",
-    "MMA::Medium": "MMA::Rampage Jackson",
-    "MMA::Hard": "MMA::Antonio Rogerio Nogueira",
-    "Expert (All Sports)::Easy": "Muay Thai::Tawanchai P.K. Saenchaimuaythaigym",
-    "Expert (All Sports)::Medium": "MMA::Rashad Evans",
-    "Expert (All Sports)::Hard": "Boxing::Andy Ruiz"
-  },
   "2026-11-13": {
     "Muay Thai::Easy": "Muay Thai::Lerdsila Chumpairtour",
     "Muay Thai::Medium": "Muay Thai::Karuhat Sor Supawan",
@@ -729,5 +712,22 @@
     "Expert (All Sports)::Easy": "Boxing::Sugar Ray Leonard",
     "Expert (All Sports)::Medium": "Muay Thai::Nico Carrillo",
     "Expert (All Sports)::Hard": "Boxing::Pernell Whitaker"
+  },
+  "2026-12-25": {
+    "Muay Thai::Easy": "Muay Thai::Nong-O Hama",
+    "Muay Thai::Medium": "Muay Thai::Samson Dutch Boy Gym",
+    "Muay Thai::Hard": "Muay Thai::Langsuan Panyuthaphum",
+    "Boxing::Easy": "Boxing::Canelo Alvarez",
+    "Boxing::Medium": "Boxing::Marcos Maidana",
+    "Boxing::Hard": "Boxing::Nigel Benn",
+    "Kickboxing::Easy": "Kickboxing::Giorgio Petrosyan",
+    "Kickboxing::Medium": "Kickboxing::Masaaki Noiri",
+    "Kickboxing::Hard": "Kickboxing::Albert Kraus",
+    "MMA::Easy": "MMA::Alexander Volkanovski",
+    "MMA::Medium": "MMA::Tony Ferguson",
+    "MMA::Hard": "MMA::Stephan Bonnar",
+    "Expert (All Sports)::Easy": "MMA::Daniel Cormier",
+    "Expert (All Sports)::Medium": "MMA::Dan Henderson",
+    "Expert (All Sports)::Hard": "Boxing::Nigel Benn"
   }
 }
