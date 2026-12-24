@@ -1,21 +1,4 @@
 {
-  "2026-11-13": {
-    "Muay Thai::Easy": "Muay Thai::Lerdsila Chumpairtour",
-    "Muay Thai::Medium": "Muay Thai::Karuhat Sor Supawan",
-    "Muay Thai::Hard": "Muay Thai::Veeraphol Sahaprom",
-    "Boxing::Easy": "Boxing::Rocky Marciano",
-    "Boxing::Medium": "Boxing::Wladimir Klitschko",
-    "Boxing::Hard": "Boxing::Vitali Klitschko",
-    "Kickboxing::Easy": "Kickboxing::Remy Bonjasky",
-    "Kickboxing::Medium": "Kickboxing::Masaaki Noiri",
-    "Kickboxing::Hard": "Kickboxing::Joe Lewis",
-    "MMA::Easy": "MMA::Fedor Emelianenko",
-    "MMA::Medium": "MMA::Ken Shamrock",
-    "MMA::Hard": "MMA::Renzo Gracie",
-    "Expert (All Sports)::Easy": "MMA::Amanda Nunes",
-    "Expert (All Sports)::Medium": "Muay Thai::Phetjeeja Lukjaoporongtom",
-    "Expert (All Sports)::Hard": "Muay Thai::Thepnimit Sitmonchai"
-  },
   "2026-11-14": {
     "Muay Thai::Easy": "Muay Thai::Superlek Kiatmuu9",
     "Muay Thai::Medium": "Muay Thai::Coban Lookchaomaesaitong",
@@ -729,5 +712,22 @@
     "Expert (All Sports)::Easy": "MMA::Daniel Cormier",
     "Expert (All Sports)::Medium": "MMA::Dan Henderson",
     "Expert (All Sports)::Hard": "Boxing::Nigel Benn"
+  },
+  "2026-12-26": {
+    "Muay Thai::Easy": "Muay Thai::Buakaw Banchamek",
+    "Muay Thai::Medium": "Muay Thai::Kaensak Sor Ploenjit",
+    "Muay Thai::Hard": "Muay Thai::Phet-tho Sitjaopho",
+    "Boxing::Easy": "Boxing::Sugar Ray Robinson",
+    "Boxing::Medium": "Boxing::Adrien Broner",
+    "Boxing::Hard": "Boxing::Salvador Sanchez",
+    "Kickboxing::Easy": "Kickboxing::Mirko Cro Cop",
+    "Kickboxing::Medium": "Kickboxing::Rob Kaman",
+    "Kickboxing::Hard": "Kickboxing::Maurice Smith",
+    "MMA::Easy": "MMA::Brock Lesnar",
+    "MMA::Medium": "MMA::Kayla Harrison",
+    "MMA::Hard": "MMA::Renzo Gracie",
+    "Expert (All Sports)::Easy": "Muay Thai::Sagat Petchyindee",
+    "Expert (All Sports)::Medium": "MMA::Nate Diaz",
+    "Expert (All Sports)::Hard": "Kickboxing::Yoshihiro Sato"
   }
 }
