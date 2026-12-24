@@ -1388,6 +1388,114 @@
       "why": "Made in Japan, and made to order. Keep the receipt.",
       "promo": null,
       "note": null
+    },
+    {
+      "id": "sanabul-essentials-long-sleeve-rash-guard",
+      "name": "Sanabul Essentials Long Sleeve Compression Rash Guard",
+      "tier": "25-50",
+      "category": "Rash guard",
+      "price": null,
+      "url": "https://link.amazon/B01K5APel",
+      "linkType": "affiliate",
+      "sports": [
+        "bjj",
+        "mma",
+        "unsure"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "A long-sleeve rash guard for no-gi and grappling days. Sizing varies, so keep the receipt.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "venum-impact-boxing-gloves",
+      "name": "Venum Impact Boxing Gloves",
+      "tier": "50-75",
+      "category": "Mid-range gloves",
+      "price": null,
+      "url": "https://link.amazon/B0j4KDeb0",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "unsure"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "Solid all-around boxing gloves for bag work and pads. Fit varies, so keep the receipt.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "fuji-all-around-bjj-gi",
+      "name": "FUJI All-Around Brazilian Style Jiu Jitsu Uniform",
+      "tier": "75-150",
+      "category": "BJJ gi",
+      "price": 132.0,
+      "url": "https://link.amazon/B03Ns9imd",
+      "linkType": "affiliate",
+      "sports": [
+        "bjj",
+        "unsure"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "A classic everyday BJJ gi that holds up to regular mat time. Sizing varies, so keep the receipt.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "elite-sports-bjj-gi-ibjjf",
+      "name": "Elite Sports BJJ Gi (IBJJF Kimono)",
+      "tier": "75-150",
+      "category": "BJJ gi",
+      "price": null,
+      "url": "https://link.amazon/B04dEJhy4",
+      "linkType": "affiliate",
+      "sports": [
+        "bjj",
+        "unsure"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "A preshrunk IBJJF-style gi that comes with a free white belt. Sizing varies, so keep the receipt.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "fairtex-fgv18-open-palm-mma-gloves",
+      "name": "Fairtex FGV18 Open Palm Muay Thai / MMA Sparring Gloves",
+      "tier": "75-150",
+      "category": "MMA gloves",
+      "price": null,
+      "url": "https://link.amazon/B0aKB4qYH",
+      "linkType": "affiliate",
+      "sports": [
+        "mma",
+        "unsure"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "Open-palm sparring gloves built for mixed striking and grappling rounds. Fit varies, so keep the receipt.",
+      "promo": null,
+      "note": null
     }
   ],
   "packages": [
