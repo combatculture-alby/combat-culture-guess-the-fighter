@@ -1,0 +1,1427 @@
+{
+  "items": [
+    {
+      "id": "ringside-mexican-style-boxing-hand-wraps-180",
+      "name": "Ringside Mexican Style Boxing Hand Wraps 180\"",
+      "tier": "under-25",
+      "category": "Hand wraps",
+      "price": 12.5,
+      "url": "https://link.amazon/B03DHNKuy",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "unsure",
+        "mma"
+      ],
+      "kinds": [
+        "practical",
+        "surprise",
+        "care"
+      ],
+      "headline": true,
+      "why": "The gift that always fits. Every striker needs a pair.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "shock-doctor-mouth-guard",
+      "name": "Shock Doctor Mouth Guard",
+      "tier": "under-25",
+      "category": "Mouthguard",
+      "price": 15.99,
+      "url": "https://link.amazon/B05NfS8AL",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "mma",
+        "bjj",
+        "unsure"
+      ],
+      "kinds": [
+        "practical",
+        "surprise",
+        "care"
+      ],
+      "headline": true,
+      "why": "A boil-and-bite guard for sparring days.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "namman-muay-thai-oil-120-ml-3-pack-listing",
+      "name": "Namman Muay Thai Oil, 120 ml (3-pack listing)",
+      "tier": "under-25",
+      "category": "Thai oil (small misc item only)",
+      "price": null,
+      "url": "https://link.amazon/B0biDaphl",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "mma",
+        "bjj",
+        "unsure"
+      ],
+      "kinds": [
+        "care"
+      ],
+      "headline": false,
+      "why": "A small bottle of Thai liniment. Minor add-on only.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "meister-glove-shoe-deodorizers-cedar",
+      "name": "Meister Glove & Shoe Deodorizers (Cedar)",
+      "tier": "under-25",
+      "category": "Glove deodorizers",
+      "price": 12.99,
+      "url": "https://link.amazon/B09DsdRUh",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "mma",
+        "bjj",
+        "unsure"
+      ],
+      "kinds": [
+        "practical",
+        "surprise",
+        "care"
+      ],
+      "headline": true,
+      "why": "Cedar inserts so the gloves don't smell next session.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "starfit-lightweight-adjustable-jump-rope",
+      "name": "STARFIT Lightweight Adjustable Jump Rope",
+      "tier": "under-25",
+      "category": "Jump rope",
+      "price": null,
+      "url": "https://link.amazon/B00JNL8Y6",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "mma",
+        "bjj",
+        "unsure"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "A jump rope for warmups. Easy to give.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "fairtex-as1-ankle-guard",
+      "name": "Fairtex AS1 Ankle Guard",
+      "tier": "under-25",
+      "category": "Ankle supports",
+      "price": null,
+      "url": "https://link.amazon/B0hn6Q0cJ",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "mma",
+        "unsure"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "Ankle support for kicking practice. Fit varies, so keep the receipt.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "shock-doctor-mouth-guard-case",
+      "name": "Shock Doctor Mouth Guard Case",
+      "tier": "under-25",
+      "category": "Mouthguard case",
+      "price": 10.99,
+      "url": "https://link.amazon/B09HYvSpI",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "mma",
+        "bjj",
+        "unsure"
+      ],
+      "kinds": [
+        "practical",
+        "surprise",
+        "care"
+      ],
+      "headline": true,
+      "why": "A ventilated case so the guard isn't loose in the bag.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "meister-glove-deodorizers-fresh-linen",
+      "name": "Meister Glove Deodorizers (Fresh Linen)",
+      "tier": "under-25",
+      "category": "Glove deodorizers",
+      "price": 12.99,
+      "url": "https://link.amazon/B0gCz884O",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "mma",
+        "bjj",
+        "unsure"
+      ],
+      "kinds": [
+        "practical",
+        "surprise",
+        "care"
+      ],
+      "headline": true,
+      "why": "Tucks into the gloves so the bag smells better.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "meister-mma-portable-hand-wrap-roller",
+      "name": "Meister MMA Portable Hand Wrap Roller",
+      "tier": "under-25",
+      "category": "Hand wrap roller",
+      "price": 19.99,
+      "url": "https://link.amazon/B0bjlxRew",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "unsure",
+        "mma"
+      ],
+      "kinds": [
+        "practical",
+        "surprise",
+        "care"
+      ],
+      "headline": true,
+      "why": "Rolls hand wraps back up. Small, and useful.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "muchfun-honeycomb-mesh-laundry-bags-3-pack",
+      "name": "Muchfun Honeycomb Mesh Laundry Bags (3 pack)",
+      "tier": "under-25",
+      "category": "Laundry bag",
+      "price": null,
+      "url": "https://link.amazon/B05O6EKgW",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "mma",
+        "bjj",
+        "unsure"
+      ],
+      "kinds": [
+        "practical",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "Mesh bags so wet wraps don't sit in the gym bag.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "clear-gear-disinfectant-32-oz",
+      "name": "Clear Gear Disinfectant, 32 oz",
+      "tier": "under-25",
+      "category": "Gear cleaner",
+      "price": null,
+      "url": "https://link.amazon/B06DnUI0j",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "mma",
+        "bjj",
+        "unsure"
+      ],
+      "kinds": [
+        "practical",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "A spray for gloves and pads after class.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "rdx-elbow-pads",
+      "name": "RDX Elbow Pads",
+      "tier": "under-25",
+      "category": "Elbow pads",
+      "price": 20.99,
+      "url": "https://www.amazon.com/dp/B0C81SC2PS",
+      "linkType": "plain",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "mma",
+        "unsure"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "Elbow pads for striking class.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "venum-kontact-knee-pads",
+      "name": "Venum Kontact Knee Pads",
+      "tier": "under-25",
+      "category": "Knee pads",
+      "price": 12.49,
+      "url": "https://link.amazon/B04Oa9o7I",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "mma",
+        "unsure",
+        "bjj"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "Soft knee pads for class.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "tiger-balm-ultra-strength-10-g",
+      "name": "Tiger Balm Ultra Strength, 10 g",
+      "tier": "under-25",
+      "category": "Recovery",
+      "price": 6.8,
+      "url": "https://link.amazon/B09V3i4cu",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "mma",
+        "bjj",
+        "unsure"
+      ],
+      "kinds": [
+        "recovery",
+        "surprise",
+        "care"
+      ],
+      "headline": true,
+      "why": "A little tin for sore muscles after class.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "champion-sports-lacrosse-balls-2-pack",
+      "name": "Champion Sports Lacrosse Balls (2 pack)",
+      "tier": "under-25",
+      "category": "Recovery",
+      "price": 6.99,
+      "url": "https://link.amazon/B0ijfjeoC",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "mma",
+        "bjj",
+        "unsure"
+      ],
+      "kinds": [
+        "recovery",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "A ball for rolling out a tight shoulder or foot.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "idson-muscle-roller",
+      "name": "IDSON Muscle Roller",
+      "tier": "under-25",
+      "category": "Recovery",
+      "price": 8.89,
+      "url": "https://link.amazon/B0c5KnN0A",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "mma",
+        "bjj",
+        "unsure"
+      ],
+      "kinds": [
+        "recovery",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "A stick for calves and quads after training.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "trekproof-hot-cold-ice-packs-3-piece",
+      "name": "TrekProof Hot/Cold Ice Packs (3 piece)",
+      "tier": "under-25",
+      "category": "Recovery",
+      "price": 15.17,
+      "url": "https://link.amazon/B0dl7RJai",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "mma",
+        "bjj",
+        "unsure"
+      ],
+      "kinds": [
+        "recovery",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "Ice or heat for the day after a hard session.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "biofreeze-roll-on-2-5-fl-oz",
+      "name": "Biofreeze Roll-On, 2.5 fl oz",
+      "tier": "under-25",
+      "category": "Recovery",
+      "price": null,
+      "url": "https://link.amazon/B0haxZkLJ",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "mma",
+        "bjj",
+        "unsure"
+      ],
+      "kinds": [
+        "recovery",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "A roll-on they'll use after training.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "salonpas-pain-relieving-patches-60-count",
+      "name": "Salonpas Pain Relieving Patches, 60 count",
+      "tier": "under-25",
+      "category": "Recovery",
+      "price": null,
+      "url": "https://link.amazon/B0dPTSGgp",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "mma",
+        "bjj",
+        "unsure"
+      ],
+      "kinds": [
+        "recovery",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "Patches for sore spots. Easy to tuck in a card.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "poshei-headband-4-pack",
+      "name": "poshei Headband, 4 pack",
+      "tier": "under-25",
+      "category": "Headband",
+      "price": null,
+      "url": "https://link.amazon/B0iltSmlm",
+      "linkType": "plain",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "mma",
+        "bjj",
+        "unsure"
+      ],
+      "kinds": [
+        "practical",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "Sweatbands for class. No size to guess.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "marsheepy-charcoal-deodorizer-bags-8-pack",
+      "name": "Marsheepy Charcoal Deodorizer Bags (8 pack)",
+      "tier": "under-25",
+      "category": "Glove deodorizers",
+      "price": null,
+      "url": "https://link.amazon/B0gjGk7xP",
+      "linkType": "plain",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "mma",
+        "bjj",
+        "unsure"
+      ],
+      "kinds": [
+        "practical",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "Charcoal bags for the gloves and the gym bag.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "on-fighting-in-thailand-matt-lucas-kindle-edition",
+      "name": "On Fighting In Thailand (Matt Lucas), Kindle edition",
+      "tier": "under-25",
+      "category": "Book",
+      "price": 19.99,
+      "url": "https://link.amazon/B0boGulAS",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "unsure"
+      ],
+      "kinds": [
+        "practical",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "Kindle edition. A Thailand fight-trip guide.",
+      "promo": null,
+      "note": "Kindle price $19.99 on Amazon; paperback listed from $3.86 (used/other offers)"
+    },
+    {
+      "id": "the-ultimate-guide-to-training-in-thailand-angela-chang-kindle-edition",
+      "name": "The Ultimate Guide to Training in Thailand (Angela Chang), Kindle edition",
+      "tier": "under-25",
+      "category": "Book",
+      "price": 24.99,
+      "url": "https://link.amazon/B06mFjBM5",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "unsure"
+      ],
+      "kinds": [
+        "practical",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "Kindle edition. A handbook for a Muay Thai training trip.",
+      "promo": null,
+      "note": "Kindle price $24.99 on Amazon; paperback from $35, hardcover $60"
+    },
+    {
+      "id": "nike-brasilia-drawstring-bag",
+      "name": "Nike Brasilia Drawstring Bag",
+      "tier": "under-25",
+      "category": "Gear bag",
+      "price": null,
+      "url": "https://link.amazon/B0fg1iuUN",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "mma",
+        "bjj",
+        "unsure"
+      ],
+      "kinds": [
+        "practical",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "A light bag for wraps, a towel, and a change of clothes.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "rdx-pro-training-sparring-boxing-gloves",
+      "name": "RDX Pro Training / Sparring Boxing Gloves",
+      "tier": "25-50",
+      "category": "Budget gloves",
+      "price": null,
+      "url": "https://link.amazon/B0eQFqbRw",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "unsure",
+        "mma"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "A starter glove for pads and the bag. Fit varies, so keep the receipt.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "venum-muay-thai-shorts-classic",
+      "name": "Venum Muay Thai Shorts Classic",
+      "tier": "25-50",
+      "category": "Shorts",
+      "price": 34.99,
+      "url": "https://link.amazon/B04cex5Ns",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "unsure"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "Muay Thai shorts they can wear to class.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "venum-challenger-2-0-headgear",
+      "name": "Venum Challenger 2.0 Headgear",
+      "tier": "25-50",
+      "category": "Headgear",
+      "price": 48.99,
+      "url": "https://link.amazon/B0iAMMbmg",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "unsure",
+        "mma"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "Headgear for sparring. Fit varies, so keep the receipt.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "title-classic-pro-style-training-gloves-3-0",
+      "name": "TITLE Classic Pro Style Training Gloves 3.0",
+      "tier": "25-50",
+      "category": "Budget gloves",
+      "price": 34.99,
+      "url": "https://link.amazon/B0c21nabp",
+      "linkType": "plain",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "unsure"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "Training gloves with a simple strap. Keep the receipt.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "revgear-pinnacle-boxing-gloves",
+      "name": "Revgear Pinnacle Boxing Gloves",
+      "tier": "25-50",
+      "category": "Budget gloves",
+      "price": 39.99,
+      "url": "https://link.amazon/B0ekSYGGd",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "unsure"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "A mid-price training glove. Fit varies, so keep the receipt.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "triggerpoint-grid-1-0-foam-roller",
+      "name": "TriggerPoint GRID 1.0 Foam Roller",
+      "tier": "25-50",
+      "category": "Recovery",
+      "price": 39.95,
+      "url": "https://link.amazon/B0dE2RsaC",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "mma",
+        "bjj",
+        "unsure"
+      ],
+      "kinds": [
+        "recovery",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "The usual foam roller for after class.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "body-back-buddy",
+      "name": "Body Back Buddy",
+      "tier": "25-50",
+      "category": "Recovery",
+      "price": 29.95,
+      "url": "https://link.amazon/B04lu2bVg",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "mma",
+        "bjj",
+        "unsure"
+      ],
+      "kinds": [
+        "recovery",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "A back and neck massager they can use without help.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "hydro-flask-24-oz-bottle",
+      "name": "Hydro Flask 24 oz Bottle",
+      "tier": "25-50",
+      "category": "Water bottle",
+      "price": 39.95,
+      "url": "https://link.amazon/B0e05gcBq",
+      "linkType": "plain",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "mma",
+        "bjj",
+        "unsure"
+      ],
+      "kinds": [
+        "practical",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "A bottle that survives the gym bag.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "under-armour-undeniable-5-0-medium-duffel",
+      "name": "Under Armour Undeniable 5.0 Medium Duffel",
+      "tier": "25-50",
+      "category": "Gear bag",
+      "price": 50.0,
+      "url": "https://link.amazon/B00ncFfyv",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "mma",
+        "bjj",
+        "unsure"
+      ],
+      "kinds": [
+        "practical",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "A medium duffel for training days.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "fairtex-racer-black-muay-thai-shorts",
+      "name": "Fairtex Racer Black Muay Thai Shorts",
+      "tier": "50-75",
+      "category": "Brand-name shorts",
+      "price": 63.0,
+      "url": "https://link.amazon/B090IXRBA",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "unsure"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "Fairtex shorts they can wear to class.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "the-glove-purifier-v2",
+      "name": "The Glove Purifier V2",
+      "tier": "50-75",
+      "category": "Glove dryer",
+      "price": 64.99,
+      "url": "https://glovepurifier.com?ref=combatculture",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "mma",
+        "bjj",
+        "unsure"
+      ],
+      "kinds": [
+        "practical",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "A glove dryer for after class.",
+      "promo": "Code COMBATCULTURE = 10% off",
+      "note": null
+    },
+    {
+      "id": "fairtex-bgv1-muay-thai-boxing-gloves",
+      "name": "Fairtex BGV1 Muay Thai Boxing Gloves",
+      "tier": "75-150",
+      "category": "Mid-range gloves",
+      "price": 139.0,
+      "url": "https://link.amazon/B0ghD38Ad",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "unsure"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "The glove a Muay Thai gym knows. Fit varies, so keep the receipt.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "fairtex-sp5-shin-guards",
+      "name": "Fairtex SP5 Shin Guards",
+      "tier": "75-150",
+      "category": "Shin guards",
+      "price": 105.0,
+      "url": "https://link.amazon/B0dWzNWDP",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "mma",
+        "unsure"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "Full-coverage shin guards. Fit varies, so a gift receipt helps.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "fairtex-bag9-barrel-gym-bag",
+      "name": "Fairtex BAG9 Barrel Gym Bag",
+      "tier": "75-150",
+      "category": "Large gear bag",
+      "price": 100.0,
+      "url": "https://link.amazon/B02nhfgc6",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "mma",
+        "bjj",
+        "unsure"
+      ],
+      "kinds": [
+        "practical",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "A real gym bag, ready for class.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "rival-rb50-bag-gloves",
+      "name": "Rival RB50 Bag Gloves",
+      "tier": "75-150",
+      "category": "Mid-range gloves",
+      "price": 99.95,
+      "url": "https://link.amazon/B0haaaKrQ",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "unsure"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "A compact glove for the heavy bag and pads.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "topboxer-win1-black",
+      "name": "TopBoxer Win1 (Black)",
+      "tier": "75-150",
+      "category": "Mid-range gloves",
+      "price": 110.0,
+      "url": "https://topboxer.com/products/win1-black",
+      "linkType": "plain",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "unsure"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "A softer sparring glove. Fit varies, so keep the receipt.",
+      "promo": "Code COMBATCULTURE5 = 5% off",
+      "note": null
+    },
+    {
+      "id": "topboxer-alien-black",
+      "name": "TopBoxer Alien (Black)",
+      "tier": "75-150",
+      "category": "Mid-range gloves",
+      "price": 110.0,
+      "url": "https://topboxer.com/products/alien-black",
+      "linkType": "plain",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "unsure"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "A firmer bag glove. Fit varies, so keep the receipt.",
+      "promo": "Code COMBATCULTURE5 = 5% off",
+      "note": null
+    },
+    {
+      "id": "isami-muay-thai-training-gloves",
+      "name": "Isami Muay Thai Training Gloves",
+      "tier": "75-150",
+      "category": "Mid-range gloves",
+      "price": 145.0,
+      "url": "https://www.chokesports.com/products/thai-boxing-gloves",
+      "linkType": "plain",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "unsure"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "Thai training gloves. Fit varies, so keep the receipt.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "adidas-groundbreaker-hybrid-bag-49l",
+      "name": "adidas Groundbreaker Hybrid Bag, 49L",
+      "tier": "75-150",
+      "category": "Gear bag",
+      "price": 113.29,
+      "url": "https://link.amazon/B03Uap1QE",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "mma",
+        "bjj",
+        "unsure"
+      ],
+      "kinds": [
+        "practical",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "A bag they can carry, with room for kit.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "hayabusa-t3-adjustable-boxing-headgear",
+      "name": "Hayabusa T3 Adjustable Boxing Headgear",
+      "tier": "75-150",
+      "category": "Headgear",
+      "price": 129.0,
+      "url": "https://link.amazon/A05XGXjjU",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "unsure",
+        "mma"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "Adjustable sparring headgear. Keep the receipt.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "rolflex-arm-leg-massager",
+      "name": "Rolflex Arm & Leg Massager",
+      "tier": "75-150",
+      "category": "Recovery",
+      "price": 79.95,
+      "url": "https://amzn.to/4ics1Si",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "mma",
+        "bjj",
+        "unsure"
+      ],
+      "kinds": [
+        "recovery",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "A roller for arms and legs after training.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "fairtex-sp3-shin-guards",
+      "name": "Fairtex SP3 Shin Guards",
+      "tier": "75-150",
+      "category": "Shin guards",
+      "price": 90.0,
+      "url": "https://link.amazon/B0iU6ec6v",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "mma",
+        "unsure"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "Smaller shin guards that pack down. Keep the receipt.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "prize-ring-pro-training-boxing-gloves",
+      "name": "Prize Ring Pro-Training Boxing Gloves",
+      "tier": "150-200",
+      "category": "Premium gloves",
+      "price": 155.0,
+      "url": "https://www.prizeringsports.com/product-page/prize-ring-pro-training-boxing-gloves-black-gold-8oz-10oz-14oz",
+      "linkType": "plain",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "unsure"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "A premium training glove. Fit varies, so keep the receipt.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "datsusara-66l-battlepack",
+      "name": "Datsusara 66L Battlepack",
+      "tier": "150-200",
+      "category": "Large gear bag",
+      "price": 179.0,
+      "url": "https://www.dsgear.com/COMBATCULTUREUSA",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "mma",
+        "bjj",
+        "unsure"
+      ],
+      "kinds": [
+        "practical",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "A hemp backpack with room for a full kit.",
+      "promo": "Code COMBATCULTUREUSA = 10% off",
+      "note": null
+    },
+    {
+      "id": "fairtex-kplc2-curved-muay-thai-pads",
+      "name": "Fairtex KPLC2 Curved Muay Thai Pads",
+      "tier": "150-200",
+      "category": "Thai pads",
+      "price": 190.0,
+      "url": "https://link.amazon/B04WbEfwE",
+      "linkType": "affiliate",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "unsure"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "Thai pads for partner work.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "heavy-hitters-h6-boxing-gloves",
+      "name": "Heavy Hitters H6 Boxing Gloves",
+      "tier": "150-200",
+      "category": "Gloves",
+      "price": 179.0,
+      "url": "https://heavyhittersgear.com/product/champion-velcro-boxing-gloves-h6-s-bk/468/category/76/display/1/",
+      "linkType": "plain",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "unsure"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "Velcro boxing gloves. Fit varies, so keep the receipt.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "onx-freedom-250-mma-sparring-gloves",
+      "name": "ONX Freedom 250 MMA Sparring Gloves",
+      "tier": "150-200",
+      "category": "Gloves",
+      "price": 187.0,
+      "url": "https://onxsports.com/products/products-red-white-blue-sparring-gloves",
+      "linkType": "plain",
+      "sports": [
+        "mma",
+        "unsure"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "MMA sparring gloves. Fit varies, so keep the receipt.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "cleto-reyes-traditional-training-gloves",
+      "name": "Cleto Reyes Traditional Training Gloves",
+      "tier": "200-300",
+      "category": "Top-end gloves",
+      "price": 269.0,
+      "url": "https://cletoreyesboxing.com/product/cleto-reyes-traditional-training-gloves/",
+      "linkType": "plain",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "unsure"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "Lace-up training gloves. A coach usually ties these.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "casanova-premium-boxing-gloves",
+      "name": "Casanova Premium Boxing Gloves",
+      "tier": "200-300",
+      "category": "Top-end gloves",
+      "price": 249.99,
+      "url": "https://theboxrshop.com/products/casanova-premium-boxing-gloves-2",
+      "linkType": "plain",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "unsure"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "Premium boxing gloves. Fit varies, so keep the receipt.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "combat-corner-cream-tj1-boxing-gloves",
+      "name": "Combat Corner Cream TJ1 Boxing Gloves",
+      "tier": "200-300",
+      "category": "Top-end gloves",
+      "price": 250.0,
+      "url": "https://combatcorner.com/products/cream-tj1-boxing-gloves-black",
+      "linkType": "plain",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "unsure"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "A premium training glove. Fit varies, so keep the receipt.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "hit-n-move-all-day-pro-balance-gloves-12-oz",
+      "name": "Hit N Move All Day Pro Balance Gloves, 12 oz",
+      "tier": "200-300",
+      "category": "Top-end gloves",
+      "price": 259.0,
+      "url": "https://hitnmove.com/products/all-day-pro-balance-12-oz-hook-and-loop",
+      "linkType": "plain",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "unsure"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "Hook-and-loop training gloves. Keep the receipt.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "hit-n-move-suvari-horse-hair-boxing-gloves",
+      "name": "Hit N Move Suvari Horse Hair Boxing Gloves",
+      "tier": "200-300",
+      "category": "Top-end gloves",
+      "price": 269.0,
+      "url": "https://hitnmove.com/products/horse-hair-gloves-lace-up",
+      "linkType": "plain",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "unsure"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "Lace-up horsehair gloves. A coach usually ties these.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "fly-superloop-x-gloves-red",
+      "name": "FLY Superloop X Gloves (Red)",
+      "tier": "200-300",
+      "category": "Top-end gloves",
+      "price": 210.0,
+      "url": "https://flysportsuk.com/en-us/collections/all-equipment/products/superloop-x-red",
+      "linkType": "plain",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "unsure"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "A top-end training glove. Fit varies, so keep the receipt.",
+      "promo": null,
+      "note": null
+    },
+    {
+      "id": "isami-pro-boxing-gloves",
+      "name": "Isami Pro Boxing Gloves",
+      "tier": "200-300",
+      "category": "Top-end gloves",
+      "price": 205.0,
+      "url": "https://www.chokesports.com/products/isami-pro-boxing-gloves",
+      "linkType": "plain",
+      "sports": [
+        "muay-thai",
+        "kickboxing",
+        "boxing",
+        "unsure"
+      ],
+      "kinds": [
+        "gear",
+        "surprise"
+      ],
+      "headline": true,
+      "why": "Made in Japan, and made to order. Keep the receipt.",
+      "promo": null,
+      "note": null
+    }
+  ],
+  "packages": [
+    {
+      "id": "pack-under-25",
+      "name": "Under $25",
+      "tier": "under-25",
+      "itemIds": [
+        "tiger-balm-ultra-strength-10-g",
+        "champion-sports-lacrosse-balls-2-pack",
+        "idson-muscle-roller"
+      ]
+    },
+    {
+      "id": "pack-25-50",
+      "name": "$25–$50",
+      "tier": "25-50",
+      "itemIds": [
+        "ringside-mexican-style-boxing-hand-wraps-180",
+        "meister-glove-deodorizers-fresh-linen",
+        "shock-doctor-mouth-guard"
+      ]
+    },
+    {
+      "id": "pack-50-75",
+      "name": "$50–$75",
+      "tier": "50-75",
+      "itemIds": [
+        "ringside-mexican-style-boxing-hand-wraps-180",
+        "meister-glove-deodorizers-fresh-linen",
+        "shock-doctor-mouth-guard",
+        "meister-mma-portable-hand-wrap-roller",
+        "shock-doctor-mouth-guard-case"
+      ]
+    }
+  ]
+}
