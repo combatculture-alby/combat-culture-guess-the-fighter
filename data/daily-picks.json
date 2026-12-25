@@ -1,21 +1,4 @@
 {
-  "2026-11-14": {
-    "Muay Thai::Easy": "Muay Thai::Superlek Kiatmuu9",
-    "Muay Thai::Medium": "Muay Thai::Coban Lookchaomaesaitong",
-    "Muay Thai::Hard": "Muay Thai::Phet-ek Sitjaopho",
-    "Boxing::Easy": "Boxing::Muhammad Ali",
-    "Boxing::Medium": "Boxing::Juan Manuel Marquez",
-    "Boxing::Hard": "Boxing::Pernell Whitaker",
-    "Kickboxing::Easy": "Kickboxing::Peter Aerts",
-    "Kickboxing::Medium": "Kickboxing::Ray Sefo",
-    "Kickboxing::Hard": "Kickboxing::Don Wilson",
-    "MMA::Easy": "MMA::Max Holloway",
-    "MMA::Medium": "MMA::Vitor Belfort",
-    "MMA::Hard": "MMA::Don Frye",
-    "Expert (All Sports)::Easy": "Muay Thai::Sagat Petchyindee",
-    "Expert (All Sports)::Medium": "MMA::Frankie Edgar",
-    "Expert (All Sports)::Hard": "MMA::Josh Barnett"
-  },
   "2026-11-15": {
     "Muay Thai::Easy": "Muay Thai::Liam Harrison",
     "Muay Thai::Medium": "Muay Thai::Nathan Corbett",
@@ -729,5 +712,22 @@
     "Expert (All Sports)::Easy": "Muay Thai::Sagat Petchyindee",
     "Expert (All Sports)::Medium": "MMA::Nate Diaz",
     "Expert (All Sports)::Hard": "Kickboxing::Yoshihiro Sato"
+  },
+  "2026-12-27": {
+    "Muay Thai::Easy": "Muay Thai::Samart Payakaroon",
+    "Muay Thai::Medium": "Muay Thai::Oley Kiatoneway",
+    "Muay Thai::Hard": "Muay Thai::Boonlai Sor.Thanikul",
+    "Boxing::Easy": "Boxing::Roy Jones Jr.",
+    "Boxing::Medium": "Boxing::Erik Morales",
+    "Boxing::Hard": "Boxing::Vitali Klitschko",
+    "Kickboxing::Easy": "Kickboxing::Tenshin Nasukawa",
+    "Kickboxing::Medium": "Kickboxing::Jerome Le Banner",
+    "Kickboxing::Hard": "Kickboxing::Yuta Kubo",
+    "MMA::Easy": "MMA::Israel Adesanya",
+    "MMA::Medium": "MMA::Mauricio Shogun Rua",
+    "MMA::Hard": "MMA::Don Frye",
+    "Expert (All Sports)::Easy": "Kickboxing::Ernesto Hoost",
+    "Expert (All Sports)::Medium": "MMA::Nick Diaz",
+    "Expert (All Sports)::Hard": "Muay Thai::Panomtuanlek Hapalang"
   }
 }
