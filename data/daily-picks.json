@@ -1,21 +1,4 @@
 {
-  "2026-11-15": {
-    "Muay Thai::Easy": "Muay Thai::Liam Harrison",
-    "Muay Thai::Medium": "Muay Thai::Nathan Corbett",
-    "Muay Thai::Hard": "Muay Thai::Sangtiennoi Sor Rungroj",
-    "Boxing::Easy": "Boxing::Evander Holyfield",
-    "Boxing::Medium": "Boxing::Gervonta Davis",
-    "Boxing::Hard": "Boxing::Jack Johnson",
-    "Kickboxing::Easy": "Kickboxing::Takeru Segawa",
-    "Kickboxing::Medium": "Kickboxing::Petchpanomrung Kiatmuu9",
-    "Kickboxing::Hard": "Kickboxing::Sam Greco",
-    "MMA::Easy": "MMA::Israel Adesanya",
-    "MMA::Medium": "MMA::Cris Cyborg",
-    "MMA::Hard": "MMA::Mark Coleman",
-    "Expert (All Sports)::Easy": "Muay Thai::Stamp Fairtex",
-    "Expert (All Sports)::Medium": "Muay Thai::Samson Dutch Boy Gym",
-    "Expert (All Sports)::Hard": "Kickboxing::Rick Roufus"
-  },
   "2026-11-16": {
     "Muay Thai::Easy": "Muay Thai::Tawanchai P.K. Saenchaimuaythaigym",
     "Muay Thai::Medium": "Muay Thai::Anuwat Kaewsamrit",
@@ -729,5 +712,22 @@
     "Expert (All Sports)::Easy": "Kickboxing::Ernesto Hoost",
     "Expert (All Sports)::Medium": "MMA::Nick Diaz",
     "Expert (All Sports)::Hard": "Muay Thai::Panomtuanlek Hapalang"
+  },
+  "2026-12-28": {
+    "Muay Thai::Easy": "Muay Thai::Jonathan Haggerty",
+    "Muay Thai::Medium": "Muay Thai::Allycia Hellen Rodrigues",
+    "Muay Thai::Hard": "Muay Thai::Rodlek P.K. Saenchaimuaythaigym",
+    "Boxing::Easy": "Boxing::Tyson Fury",
+    "Boxing::Medium": "Boxing::Terence Crawford",
+    "Boxing::Hard": "Boxing::Tommy Morrison",
+    "Kickboxing::Easy": "Kickboxing::Remy Bonjasky",
+    "Kickboxing::Medium": "Kickboxing::Ray Sefo",
+    "Kickboxing::Hard": "Kickboxing::Yoshihiro Sato",
+    "MMA::Easy": "MMA::Demetrious Johnson",
+    "MMA::Medium": "MMA::Zhang Weili",
+    "MMA::Hard": "MMA::Josh Barnett",
+    "Expert (All Sports)::Easy": "MMA::Francis Ngannou",
+    "Expert (All Sports)::Medium": "Boxing::Wladimir Klitschko",
+    "Expert (All Sports)::Hard": "Kickboxing::Bill Wallace"
   }
 }
