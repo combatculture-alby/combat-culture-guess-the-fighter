@@ -1,21 +1,4 @@
 {
-  "2026-11-21": {
-    "Muay Thai::Easy": "Muay Thai::Stamp Fairtex",
-    "Muay Thai::Medium": "Muay Thai::Nabil Anane",
-    "Muay Thai::Hard": "Muay Thai::Chamuekpet Hapalang",
-    "Boxing::Easy": "Boxing::Oleksandr Usyk",
-    "Boxing::Medium": "Boxing::Shane Mosley",
-    "Boxing::Hard": "Boxing::Nigel Benn",
-    "Kickboxing::Easy": "Kickboxing::Alistair Overeem",
-    "Kickboxing::Medium": "Kickboxing::Masato",
-    "Kickboxing::Hard": "Kickboxing::Rick Roufus",
-    "MMA::Easy": "MMA::Charles Oliveira",
-    "MMA::Medium": "MMA::Zhang Weili",
-    "MMA::Hard": "MMA::Stephan Bonnar",
-    "Expert (All Sports)::Easy": "Boxing::Muhammad Ali",
-    "Expert (All Sports)::Medium": "Kickboxing::Mike Bernardo",
-    "Expert (All Sports)::Hard": "Boxing::Chris Eubank Sr."
-  },
   "2026-11-22": {
     "Muay Thai::Easy": "Muay Thai::Samart Payakaroon",
     "Muay Thai::Medium": "Muay Thai::Samson Dutch Boy Gym",
@@ -729,5 +712,22 @@
     "Expert (All Sports)::Easy": "MMA::Islam Makhachev",
     "Expert (All Sports)::Medium": "Muay Thai::Damien Alamos",
     "Expert (All Sports)::Hard": "Muay Thai::Malaipet Sasiprapa"
+  },
+  "2027-01-03": {
+    "Muay Thai::Easy": "Muay Thai::Prajanchai P.K. Saenchaimuaythaigym",
+    "Muay Thai::Medium": "Muay Thai::Nadaka Yoshinari",
+    "Muay Thai::Hard": "Muay Thai::Jean-Charles Skarbowsky",
+    "Boxing::Easy": "Boxing::Mike Tyson",
+    "Boxing::Medium": "Boxing::Joe Louis",
+    "Boxing::Hard": "Boxing::Andy Ruiz",
+    "Kickboxing::Easy": "Kickboxing::Semmy Schilt",
+    "Kickboxing::Medium": "Kickboxing::Mike Bernardo",
+    "Kickboxing::Hard": "Kickboxing::Bill Wallace",
+    "MMA::Easy": "MMA::Charles Oliveira",
+    "MMA::Medium": "MMA::Nick Diaz",
+    "MMA::Hard": "MMA::Gilbert Melendez",
+    "Expert (All Sports)::Easy": "Muay Thai::Lerdsila Chumpairtour",
+    "Expert (All Sports)::Medium": "Kickboxing::Anissa Meksen",
+    "Expert (All Sports)::Hard": "Muay Thai::Phet-ek Sitjaopho"
   }
 }
