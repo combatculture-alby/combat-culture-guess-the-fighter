@@ -681,6 +681,7 @@ const CC_GLOVES = [
   {
     "id": "fairtex-bgv1",
     "brand": "Fairtex",
+    "affiliateUrl": "https://fairtexstore.com/products/fairtex-bgv1-muay-thai-boxing-glove?sca_ref=12268103.XnuJLUtQC8",
     "model": "BGV1",
     "testedWeight": "16 oz",
     "use": "Both",
@@ -3190,6 +3191,7 @@ if (typeof module !== 'undefined') module.exports = CC_GLOVES;
       <span class="stat"><small>${g.gloveType==='MMA Sparring'?'Size':'Tested At'}</small><strong>${esc(g.testedWeight||'Not recorded')}</strong></span>
       <span class="stat"><small>Reviewer Fit</small><strong>${esc(g.fit && g.fit!=='Unsure'?g.fit:'Not Rated')}</strong></span></div>
       ${g.priceStatus.startsWith('Owner MSRP fallback')?'<p class="fineprint">Estimated using Combat Culture reference MSRP. Current retailer price unverified.</p>':''}
+      ${g.affiliateUrl?`<p class="fineprint"><a class="review-link" href="${esc(g.affiliateUrl)}" target="_blank" rel="sponsored nofollow noopener noreferrer">View at Fairtex Store</a> (affiliate link)</p>`:'' }
       ${g.priceUrl?`<p class="fineprint">${g.priceStatus.startsWith('Converted')?'Approx. USD conversion. ':''}${g.priceStatus.startsWith('Representative')?'Comparable model; verify exact version. ':''}${g.priceStatus.includes('sold out')?'Listed item may be sold out. ':''}Price checked ${esc(g.priceCheckedOn)}. <a class="review-link" href="${esc(g.priceUrl)}" target="_blank" rel="noopener noreferrer">View retailer listing</a></p>`:''}
       ${g.gloveType==='MMA Sparring'&&g.mmaSpecs?`<p class="fineprint">Manufacturer details: ${esc(g.mmaSpecs)}</p>`:''}
       ${g.gloveType==='MMA Sparring'&&g.ownerAssessment?`<p class="match-reason">From our training: ${esc(g.ownerAssessment)}</p>`:''}
