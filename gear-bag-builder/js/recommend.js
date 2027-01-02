@@ -210,12 +210,32 @@ function collapseGroups(list) {
       out.push(copy);
       continue;
     }
-    existing.otherStores.push({
+    const alternate = {
       url: product.url,
       store: product.store,
       buttonLabel: product.buttonLabel,
       discountCode: product.discount_code || null,
-    });
+    };
+    // Present verified Fairtex Store links first for these exact duplicate products.
+    // Keep the original ranked product's identity, score, description and price.
+    const directFairtex = ["fairtex-bgv1", "fairtex-bag9"].includes(product.group)
+      && product.store === "Fairtex Store (US)" && existing.store === "Amazon"
+      && product.url.includes("sca_ref=");
+    if (directFairtex) {
+      existing.otherStores.unshift({
+        url: existing.url,
+        store: existing.store,
+        buttonLabel: existing.buttonLabel,
+        discountCode: existing.discount_code || null,
+      });
+      existing.url = product.url;
+      existing.store = product.store;
+      existing.buttonLabel = product.buttonLabel;
+      existing.discount_code = product.discount_code || null;
+      existing.needs_tag = product.needs_tag;
+    } else {
+      existing.otherStores.push(alternate);
+    }
   }
   return out;
 }
